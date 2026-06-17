@@ -42,12 +42,19 @@
   touch-action: manipulation;
 }
 
-.filter-chip:hover {
-  border-color: var(--mat-sys-primary);
-  color: var(--mat-sys-primary);
+/* Hover apenas em dispositivos com ponteiro real (mouse).
+ * Em touch (mobile) o browser mantém :hover após o toque ("sticky hover"),
+ * o que fazia o texto do chip ativo ficar laranja sobre fundo laranja — invisível.
+ * @media (hover: hover) garante que essas regras nunca disparem em touch. */
+@media (hover: hover) {
+  .filter-chip:hover {
+    border-color: var(--mat-sys-primary);
+    color: var(--mat-sys-primary);
+  }
 }
 
-.filter-chip--active {
+.filter-chip--active,
+.filter-chip--active:hover {
   border-color: var(--mat-sys-primary);
   background: var(--mat-sys-primary);
   color: #fff;
