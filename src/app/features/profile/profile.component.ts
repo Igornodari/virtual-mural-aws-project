@@ -43,6 +43,15 @@ export class ProfileComponent extends BaseComponent implements OnInit {
   /** Reflete a flag opt-in. Sincroniza com o OnboardingService. */
   isProvider = signal(false);
 
+  /**
+   * URL da foto exibida no avatar. Vem da conta Google (claim `picture`)
+   * quando o usuário está vinculado ao Google, ou de uma foto própria
+   * definida via campo de perfil. `null` cai no ícone padrão. Um sinal
+   * separado do form permite zerar em caso de erro de carregamento sem
+   * apagar o valor salvo.
+   */
+  avatarUrl = signal<string | null>(null);
+
   get isGoogleUser(): boolean {
     return this.user?.authProvider === 'google';
   }
@@ -52,6 +61,7 @@ export class ProfileComponent extends BaseComponent implements OnInit {
     familyName: [''],
     email: ['', [Validators.required, Validators.email]],
     phone: [''],
+    avatarUrl: [''],
   });
 
   addressForm = this.fb.nonNullable.group({
@@ -148,7 +158,9 @@ export class ProfileComponent extends BaseComponent implements OnInit {
         familyName: u.familyName ?? '',
         email: u.email ?? '',
         phone: u.phone ?? '',
+        avatarUrl: u.avatarUrl ?? '',
       });
+      this.avatarUrl.set(u.avatarUrl?.trim() || null);
     }
     const addr = this.onboardingService.profile.condominiumAddress;
     if (addr) {
@@ -164,7 +176,11 @@ export class ProfileComponent extends BaseComponent implements OnInit {
           familyName: me.familyName ?? '',
           email: me.email ?? '',
           phone: me.phone ?? '',
+          avatarUrl: me.avatarUrl ?? this.personalForm.controls.avatarUrl.value ?? '',
         });
+        const resolvedAvatar =
+          me.avatarUrl?.trim() || this.user?.avatarUrl?.trim() || null;
+        this.avatarUrl.set(resolvedAvatar);
 
         const condo = me.condominium;
         if (condo) {
@@ -207,15 +223,30 @@ export class ProfileComponent extends BaseComponent implements OnInit {
     if (this.personalForm.invalid) return;
     this.isSavingPersonal.set(true);
     const formValue = this.personalForm.getRawValue();
+    const trimmedAvatar = formValue.avatarUrl?.trim() ?? '';
     const payload: UpdateProfilePayload = {
       givenName: formValue.givenName,
       familyName: formValue.familyName,
       phone: formValue.phone,
+      // String vazia limpa a foto própria; o backend volta a exibir a
+      // foto do Google (claim `picture`) na próxima sincronização.
+      avatarUrl: trimmedAvatar,
     };
 
     this.userApi.updateProfile(payload).pipe(
       finalize(() => this.isSavingPersonal.set(false)),
-    ).subscribe();
+    ).subscribe({
+      next: () => this.avatarUrl.set(trimmedAvatar || null),
+    });
+  }
+
+  /**
+   * Fallback quando a URL da foto falha ao carregar (link quebrado,
+   * foto do Google expirada). Cai para o ícone padrão sem apagar o
+   * valor salvo no formulário.
+   */
+  onAvatarError(): void {
+    this.avatarUrl.set(null);
   }
 
   saveAddress(): void {

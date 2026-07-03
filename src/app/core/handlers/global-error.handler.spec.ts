@@ -97,4 +97,55 @@ describe('GlobalErrorHandler', () => {
       expect(captureSpy).toHaveBeenCalledTimes(1);
     });
   });
+
+  describe('Feedback ao usuário (snackbar)', () => {
+    it('exibe snackbar de erro para 4xx COM mensagem do backend', () => {
+      const error = new HttpErrorResponse({
+        status: 400,
+        error: { message: 'Falha ao processar' },
+        url: '/api/test',
+      });
+      handler.handleError(error);
+      expect(snackBarSpy.error).toHaveBeenCalledWith('Falha ao processar');
+    });
+
+    it('exibe snackbar de aviso para 4xx com warning do backend', () => {
+      const error = new HttpErrorResponse({
+        status: 409,
+        error: { warning: 'Atenção: já existe' },
+        url: '/api/test',
+      });
+      handler.handleError(error);
+      expect(snackBarSpy.warning).toHaveBeenCalledWith('Atenção: já existe');
+      expect(snackBarSpy.error).not.toHaveBeenCalled();
+    });
+
+    it('NÃO exibe snackbar para 4xx SEM mensagem (apenas log)', () => {
+      const error = new HttpErrorResponse({ status: 404, url: '/api/test' });
+      handler.handleError(error);
+      expect(snackBarSpy.error).not.toHaveBeenCalled();
+      expect(snackBarSpy.warning).not.toHaveBeenCalled();
+    });
+
+    it('NÃO exibe snackbar para erro 5xx (técnico — só log/Sentry)', () => {
+      const error = new HttpErrorResponse({
+        status: 500,
+        error: { message: 'Internal error' },
+        url: '/api/test',
+      });
+      handler.handleError(error);
+      expect(snackBarSpy.error).not.toHaveBeenCalled();
+    });
+
+    it('NÃO exibe snackbar para falha de rede (status 0)', () => {
+      const error = new HttpErrorResponse({ status: 0, url: '/api/test' });
+      handler.handleError(error);
+      expect(snackBarSpy.error).not.toHaveBeenCalled();
+    });
+
+    it('NÃO exibe snackbar para exceção JS inesperada (só log/Sentry)', () => {
+      handler.handleError(new Error('boom'));
+      expect(snackBarSpy.error).not.toHaveBeenCalled();
+    });
+  });
 });

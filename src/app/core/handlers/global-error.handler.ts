@@ -50,8 +50,18 @@ export class GlobalErrorHandler implements ErrorHandler {
       return;
     }
 
-    if (shouldReportToSentry(normalizedError)) {
-      SentryReporter.capture(normalizedError);
+    // Todo erro é sempre registrado em logs/monitoramento.
+    this.logError(normalizedError);
+
+    // Snackbar SOMENTE para erros que carregam uma mensagem de feedback
+    // destinada ao usuário — ou seja, respostas de cliente (4xx) com uma
+    // mensagem/aviso explícito vindo do backend. Erros técnicos (5xx,
+    // falha de rede status 0, exceções JS inesperadas) não viram toast:
+    // ficam apenas nos logs. Feedback pontual continua a cargo dos
+    // componentes (ex.: login, perfil), que chamam o SnackBarService
+    // diretamente para mensagens específicas da ação.
+    if (!this.isUserFacingFeedback(normalizedError)) {
+      return;
     }
 
     const snackBar = this.injector.get(SnackBarService);
@@ -67,6 +77,43 @@ export class GlobalErrorHandler implements ErrorHandler {
 
       snackBar.error(message);
     });
+  }
+
+  /**
+   * Registra o erro no monitoramento (Sentry para 5xx/rede/JS) e no
+   * console para diagnóstico. Nunca exibe UI.
+   */
+  private logError(error: unknown): void {
+    if (shouldReportToSentry(error)) {
+      SentryReporter.capture(error);
+    }
+    console.error('[GlobalErrorHandler]', error);
+  }
+
+  /**
+   * Um erro é "feedback ao usuário" quando é uma resposta HTTP de cliente
+   * (4xx) que traz uma mensagem/aviso explícito do backend. Sem mensagem
+   * explícita (ex.: 404/403 sem corpo, timeout, 5xx) não há o que comunicar
+   * ao usuário além de ruído — esses casos ficam só nos logs.
+   */
+  private isUserFacingFeedback(error: unknown): boolean {
+    if (!(error instanceof HttpErrorResponse)) {
+      return false;
+    }
+
+    if (error.status < 400 || error.status >= 500) {
+      return false;
+    }
+
+    const payload = this.asErrorPayload(error.error);
+    const hasExplicitMessage = Boolean(
+      this.firstMessage(payload.warning ?? payload.warnings) ||
+        this.firstMessage(payload.message) ||
+        payload.errors?.[0]?.message?.trim() ||
+        (typeof error.error === 'string' && error.error.trim()),
+    );
+
+    return hasExplicitMessage;
   }
 
   private unwrapError(error: unknown): unknown {

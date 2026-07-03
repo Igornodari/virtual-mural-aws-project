@@ -2,7 +2,17 @@
       <main class="profile-main">
         <div class="profile-header">
           <div class="avatar-circle">
-            <mat-icon class="avatar-icon">person</mat-icon>
+            @if (avatarUrl(); as photo) {
+              <img
+                class="avatar-image"
+                [src]="photo"
+                [alt]="user?.displayName || ('PROFILE.AVATAR_ALT' | translate)"
+                referrerpolicy="no-referrer"
+                (error)="onAvatarError()"
+              />
+            } @else {
+              <mat-icon class="avatar-icon">person</mat-icon>
+            }
           </div>
           <div>
             <h1 class="profile-name">{{ user?.givenName || user?.displayName }}</h1>
@@ -82,6 +92,7 @@
               <mat-icon class="tab-icon">person</mat-icon>
               {{ 'PROFILE.TABS.PERSONAL' | translate }}
             </ng-template>
+            <ng-template matTabContent>
             <div class="tab-content">
               <mat-card class="surface-card">
                 <mat-card-content>
@@ -107,6 +118,13 @@
                         [placeholder]="'COMMON.PLACEHOLDERS.PHONE' | translate" />
                       <mat-icon matSuffix>phone</mat-icon>
                     </mat-form-field>
+                    <mat-form-field appearance="outline" class="w-full">
+                      <mat-label>{{ 'PROFILE.PERSONAL.PHOTO_URL' | translate }}</mat-label>
+                      <input matInput formControlName="avatarUrl" type="url"
+                        [placeholder]="'PROFILE.PERSONAL.PHOTO_URL_PLACEHOLDER' | translate" />
+                      <mat-icon matSuffix>photo_camera</mat-icon>
+                      <mat-hint>{{ 'PROFILE.PERSONAL.PHOTO_URL_HINT' | translate }}</mat-hint>
+                    </mat-form-field>
                     <div class="form-actions">
                       <button mat-raised-button color="primary" type="submit"
                         [disabled]="personalForm.invalid || isSavingPersonal()">
@@ -119,6 +137,7 @@
                 </mat-card-content>
               </mat-card>
             </div>
+            </ng-template>
           </mat-tab>
 
           <!-- Aba: Endereço e Condomínio -->
@@ -127,6 +146,7 @@
               <mat-icon class="tab-icon">location_city</mat-icon>
               {{ 'PROFILE.TABS.ADDRESS' | translate }}
             </ng-template>
+            <ng-template matTabContent>
             <div class="tab-content">
               <mat-card class="surface-card">
                 <mat-card-content>
@@ -194,6 +214,7 @@
                 </mat-card-content>
               </mat-card>
             </div>
+            </ng-template>
           </mat-tab>
 
           <!-- Aba: Segurança -->
@@ -202,6 +223,7 @@
               <mat-icon class="tab-icon">security</mat-icon>
               {{ 'PROFILE.TABS.SECURITY' | translate }}
             </ng-template>
+            <ng-template matTabContent>
             <div class="tab-content">
 
               <!-- Info de autenticação -->
@@ -322,6 +344,7 @@
               }
 
             </div>
+            </ng-template>
           </mat-tab>
 
         </mat-tab-group>

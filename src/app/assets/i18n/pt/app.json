@@ -324,8 +324,12 @@
       "SECURITY": "Segurança"
     },
     "PERSONAL": {
-      "SAVED_SUCCESS": "Dados pessoais salvos com sucesso!"
+      "SAVED_SUCCESS": "Dados pessoais salvos com sucesso!",
+      "PHOTO_URL": "Foto de perfil (URL)",
+      "PHOTO_URL_PLACEHOLDER": "https://.../minha-foto.jpg",
+      "PHOTO_URL_HINT": "Deixe em branco para usar a foto da sua conta Google."
     },
+    "AVATAR_ALT": "Foto de perfil",
     "ADDRESS": {
       "CONDO_NAME": "Nome do Condomínio",
       "CONDO_NAME_PLACEHOLDER": "Ex: Residencial das Flores",
