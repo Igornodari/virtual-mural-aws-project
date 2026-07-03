@@ -324,8 +324,12 @@
       "SECURITY": "Security"
     },
     "PERSONAL": {
-      "SAVED_SUCCESS": "Personal data saved successfully!"
+      "SAVED_SUCCESS": "Personal data saved successfully!",
+      "PHOTO_URL": "Profile photo (URL)",
+      "PHOTO_URL_PLACEHOLDER": "https://.../my-photo.jpg",
+      "PHOTO_URL_HINT": "Leave blank to use your Google account photo."
     },
+    "AVATAR_ALT": "Profile photo",
     "ADDRESS": {
       "CONDO_NAME": "Condominium Name",
       "CONDO_NAME_PLACEHOLDER": "e.g. Residencial das Flores",

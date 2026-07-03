@@ -10,7 +10,6 @@ import {
 } from '@angular/common/http/testing';
 import { ErrorHandler } from '@angular/core';
 import { Router } from '@angular/router';
-import { TranslateService } from '@ngx-translate/core';
 
 import { errorInterceptor } from './error.interceptor';
 import { SnackBarService } from '../../services/snack-bar.service';
@@ -20,13 +19,11 @@ describe('errorInterceptor', () => {
   let httpClient: HttpClient;
   let snackBarSpy: { error: ReturnType<typeof vi.fn> };
   let errorHandlerSpy: { handleError: ReturnType<typeof vi.fn> };
-  let translateSpy: { instant: ReturnType<typeof vi.fn> };
   let routerSpy: { navigate: ReturnType<typeof vi.fn> };
 
   beforeEach(() => {
     snackBarSpy = { error: vi.fn() };
     errorHandlerSpy = { handleError: vi.fn() };
-    translateSpy = { instant: vi.fn().mockImplementation((key: string) => key) };
     routerSpy = { navigate: vi.fn().mockResolvedValue(true) };
 
     TestBed.configureTestingModule({
@@ -35,7 +32,6 @@ describe('errorInterceptor', () => {
         provideHttpClientTesting(),
         { provide: SnackBarService, useValue: snackBarSpy },
         { provide: ErrorHandler, useValue: errorHandlerSpy },
-        { provide: TranslateService, useValue: translateSpy },
         { provide: Router, useValue: routerSpy },
       ],
     });
@@ -46,7 +42,7 @@ describe('errorInterceptor', () => {
 
   afterEach(() => httpMock.verify());
 
-  it('delega o erro ao ErrorHandler', () => {
+  it('delega o erro ao ErrorHandler (que centraliza log e feedback)', () => {
     // eslint-disable-next-line @typescript-eslint/no-empty-function
     httpClient.get('/api/data').subscribe({ error: () => {} });
     httpMock
@@ -64,7 +60,7 @@ describe('errorInterceptor', () => {
     expect(thrownError).toBeTruthy();
   });
 
-  it('exibe snackbar de erro com a mensagem do payload', () => {
+  it('não exibe snackbar próprio — o feedback é decidido pelo GlobalErrorHandler', () => {
     // eslint-disable-next-line @typescript-eslint/no-empty-function
     httpClient.get('/api/data').subscribe({ error: () => {} });
     httpMock
@@ -73,10 +69,10 @@ describe('errorInterceptor', () => {
         { message: 'Falha ao processar' },
         { status: 400, statusText: 'Bad Request' },
       );
-    expect(snackBarSpy.error).toHaveBeenCalledWith('Falha ao processar');
+    expect(snackBarSpy.error).not.toHaveBeenCalled();
   });
 
-  it('redireciona para /login em 401 sem exibir snackbar de erro', () => {
+  it('redireciona para /login em 401', () => {
     // eslint-disable-next-line @typescript-eslint/no-empty-function
     httpClient.get('/api/data').subscribe({ error: () => {} });
     httpMock
@@ -87,19 +83,5 @@ describe('errorInterceptor', () => {
       );
     expect(routerSpy.navigate).toHaveBeenCalledWith(['/login']);
     expect(snackBarSpy.error).not.toHaveBeenCalled();
-  });
-
-  it('traduz a mensagem de erro quando ela é uma chave i18n', () => {
-    translateSpy.instant.mockReturnValue('Mensagem traduzida');
-    // eslint-disable-next-line @typescript-eslint/no-empty-function
-    httpClient.get('/api/data').subscribe({ error: () => {} });
-    httpMock
-      .expectOne('/api/data')
-      .flush(
-        { message: 'COMMON.FEEDBACK.ERROR' },
-        { status: 400, statusText: 'Bad Request' },
-      );
-    expect(translateSpy.instant).toHaveBeenCalledWith('COMMON.FEEDBACK.ERROR');
-    expect(snackBarSpy.error).toHaveBeenCalledWith('Mensagem traduzida');
   });
 });
