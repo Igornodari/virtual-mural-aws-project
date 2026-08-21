@@ -228,10 +228,19 @@ export class MuralAppointmentsPageComponent extends BaseComponent implements OnI
   }
 
   onCancelAsCustomer(appointment: AppointmentDto): void {
+    // Cancelar algo já cobrado sem dizer que o dinheiro volta esconde do
+    // morador justamente a informação que mais importa naquele momento.
+    const estaPago = appointment.status === 'paid';
+
+    const subTitle = estaPago
+      ? 'Tem certeza que deseja cancelar este agendamento? ' +
+        'O valor pago será devolvido. Essa ação não pode ser desfeita.'
+      : 'Tem certeza que deseja cancelar este agendamento? Essa ação não pode ser desfeita.';
+
     const confirmRef = this.dialog.open(AppDialogConfirmationComponent, {
       data: {
         title: 'Cancelar agendamento',
-        subTitle: 'Tem certeza que deseja cancelar este agendamento? Essa ação não pode ser desfeita.',
+        subTitle,
       },
       width: '420px',
       maxWidth: '100vw',

@@ -1,0 +1,37 @@
+{
+  "feature": "cancelar-agendamento-pago",
+  "timestamp": "2026-08-21T18:16:19.336Z",
+  "gitRev": "f0c9258",
+  "command": "npm run test:ci -- --reporters=json --output-file=.spec/verification/raw.json",
+  "reporter": "vitest-json",
+  "exitCode": 0,
+  "testsParsed": 417,
+  "results": {
+    "AC-034": {
+      "status": "pass",
+      "testName": "canCustomerCancelAppointment permite cancelar agendamento pago antes do horário @spec:AC-034 permite cancelar agendamento pago antes do horário @spec:AC-034",
+      "method": "vitest-json"
+    },
+    "AC-035": {
+      "status": "pass",
+      "testName": "canCustomerCancelAppointment não permite cancelar agendamento pago depois do horário @spec:AC-035 não permite cancelar agendamento pago depois do horário @spec:AC-035",
+      "method": "vitest-json"
+    },
+    "AC-036": {
+      "status": "pass",
+      "testName": "MuralAppointmentsPageComponent — confirmação de cancelamento avisa sobre a devolução ao cancelar agendamento pago @spec:AC-036 avisa sobre a devolução ao cancelar agendamento pago @spec:AC-036",
+      "method": "vitest-json"
+    },
+    "AC-037": {
+      "status": "pass",
+      "testName": "MuralAppointmentsPageComponent — confirmação de cancelamento não promete devolução quando não houve cobrança @spec:AC-037 não promete devolução quando não houve cobrança @spec:AC-037",
+      "method": "vitest-json"
+    },
+    "AC-038": {
+      "status": "pass",
+      "testName": "canCustomerCancelAppointment não permite cancelar agendamento concluído @spec:AC-038 não permite cancelar agendamento concluído @spec:AC-038",
+      "method": "vitest-json"
+    }
+  },
+  "principles": {}
+}

@@ -88,7 +88,10 @@ function configureTestBed(
       provideAnimationsAsync(),
       {
         provide: AppointmentApiService,
-        useValue: { findMine: vi.fn().mockReturnValue(of(appointments)) },
+        useValue: {
+          findMine: vi.fn().mockReturnValue(of(appointments)),
+          cancelByCustomer: vi.fn().mockReturnValue(of({})),
+        },
       },
       { provide: OnboardingService, useValue: { isProvider, getProfile: vi.fn().mockReturnValue(of(profile)) } },
       {
@@ -270,5 +273,45 @@ describe('MuralAppointmentsPageComponent — classificação', () => {
     configureTestBed([prov], makeProfile(), false);
     const comp = mount();
     expect(comp.isProvider()).toBe(false);
+  });
+});
+
+// ── Texto de confirmação do cancelamento ─────────────────────────────────────
+// feature cancelar-agendamento-pago
+//
+// Cancelar algo já cobrado sem dizer que o dinheiro volta esconde do morador
+// justamente a informação que mais importa naquele momento.
+
+describe('MuralAppointmentsPageComponent — confirmação de cancelamento', () => {
+  // O componente é standalone e importa o módulo do diálogo, então o MatDialog
+  // vem do injetor DELE — um provider no TestBed não é usado. Espionar o
+  // protótipo intercepta qualquer que seja o injetor.
+  function montarComDialogEspiao() {
+    const open = vi
+      .spyOn(MatDialog.prototype, 'open')
+      .mockReturnValue({ afterClosed: () => of(false) } as never);
+
+    configureTestBed([]);
+    return { componente: mount(), open };
+  }
+
+  afterEach(() => vi.restoreAllMocks());
+
+  it('avisa sobre a devolução ao cancelar agendamento pago @spec:AC-036', () => {
+    const { componente, open } = montarComDialogEspiao();
+
+    componente.onCancelAsCustomer({ id: 'appt-1', status: 'paid' } as AppointmentDto);
+
+    const texto = (open.mock.calls[0][1] as { data: { subTitle: string } }).data.subTitle;
+    expect(texto).toContain('devolvido');
+  });
+
+  it('não promete devolução quando não houve cobrança @spec:AC-037', () => {
+    const { componente, open } = montarComDialogEspiao();
+
+    componente.onCancelAsCustomer({ id: 'appt-1', status: 'confirmed' } as AppointmentDto);
+
+    const texto = (open.mock.calls[0][1] as { data: { subTitle: string } }).data.subTitle;
+    expect(texto).not.toContain('devolvido');
   });
 });

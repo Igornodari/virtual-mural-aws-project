@@ -1,14 +1,17 @@
 import { Pipe, PipeTransform } from '@angular/core';
 
 import { AppointmentDto } from 'src/app/core/services/appointment-api.service';
+import { canCustomerCancelAppointment } from 'src/app/shared/utils/appointment-status.util';
 
 /**
  * Determina se o morador pode cancelar este agendamento.
  *
- * Regra de negócio: pode cancelar enquanto o pagamento não estiver
- * efetivado. Depois de `paid`/`completed` o cancelamento deve ser
- * tratado fora do app (sem reembolso) para evitar desistências
- * que prejudiquem o prestador.
+ * Delega para a regra única em `appointment-status.util`, que também é usada
+ * pelo painel de agendamentos — duas cópias da mesma regra divergiriam.
+ *
+ * Regra de negócio: pode cancelar antes do pagamento, e também depois dele
+ * enquanto o horário não chegar — nesse caso com estorno automático. Depois
+ * do horário o backend recusa, então o botão não aparece.
  */
 @Pipe({
   name: 'canCancelAsCustomer',
@@ -16,11 +19,6 @@ import { AppointmentDto } from 'src/app/core/services/appointment-api.service';
 })
 export class CanCancelAsCustomerPipe implements PipeTransform {
   transform(appointment: AppointmentDto | null | undefined): boolean {
-    if (!appointment) return false;
-    return (
-      appointment.status === 'pending' ||
-      appointment.status === 'confirmed' ||
-      appointment.status === 'awaiting_payment'
-    );
+    return canCustomerCancelAppointment(appointment);
   }
 }
