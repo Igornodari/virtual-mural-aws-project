@@ -10,7 +10,8 @@
     "test": "ng test",
     "test:ci": "ng test --no-watch --no-progress",
     "lint": "ng lint",
-    "serve:ssr:aws-frontend": "node dist/aws-frontend/server/server.mjs"
+    "serve:ssr:aws-frontend": "node dist/aws-frontend/server/server.mjs",
+    "prebuild": "node scripts/inject-build-env.mjs"
   },
   "private": true,
   "packageManager": "npm@10.9.2",
@@ -38,7 +39,6 @@
     "@vercel/analytics": "^2.0.1",
     "aws-amplify": "^6.16.2",
     "cpf-cnpj-validator": "^1.0.3",
-    "crypto-js": "^4.2.0",
     "date-fns": "^4.1.0",
     "echarts": "^6.0.0",
     "express": "^5.1.0",
@@ -55,7 +55,6 @@
     "@angular/compiler-cli": "^21.2.0",
     "@angular/material": "^21.2.1",
     "@eslint/js": "^10.0.1",
-    "@types/crypto-js": "^4.2.2",
     "@types/express": "^5.0.1",
     "@types/node": "^20.17.19",
     "@types/qrcode": "^1.5.6",

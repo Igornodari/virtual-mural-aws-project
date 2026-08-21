@@ -2,7 +2,9 @@ export const environment = {
   production: true,
   apiBaseUrl: 'https://mural-virtual-backend.up.railway.app/api/v1',
   version: '0.0.1',
-  sentryDsn: '',  // Configure: variável de ambiente SENTRY_DSN no Vercel
+  // Preenchido no build pelo prebuild (scripts/inject-build-env.mjs) a partir
+  // da variável de ambiente SENTRY_DSN. Vazio aqui = sem monitoramento.
+  sentryDsn: '',
   stripePublishableKey: 'pk_live_51Stc9CENa5vvo4XzQyZXR9vBGd3MWCQEhbmeUBi4rjO6aB7qAKemvCOywmIwHpFUsvFpyMH9nYvACWMSkXfKWl5J00gN0GxJDJ',
   aws: {
     region: 'sa-east-1',

@@ -1,0 +1,3740 @@
+{
+  "schema": 1,
+  "sinais": {
+    "ARQUIVO_INEXISTENTE::observabilidade-do-frontend::T-001": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "T-001",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.442Z",
+      "ultimaVez": "2026-08-21T16:39:37.771Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_INEXISTENTE::observabilidade-do-frontend::T-002": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "T-002",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:31:14.443Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_TESTE::observabilidade-do-frontend::AC-021": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-021",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:31:14.443Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_TESTE::observabilidade-do-frontend::AC-022": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-022",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:31:14.443Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_TESTE::observabilidade-do-frontend::AC-023": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-023",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:31:14.443Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_TESTE::observabilidade-do-frontend::AC-024": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-024",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:31:14.443Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_TESTE::observabilidade-do-frontend::AC-025": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-025",
+      "ocorrencias": 3,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_TESTE::observabilidade-do-frontend::AC-026": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-026",
+      "ocorrencias": 3,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.config.server.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.config.server.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.config.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.config.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.routes.server.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.routes.server.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.routes.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.routes.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/app.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/app.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/.gitkeep": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/.gitkeep",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/email-templates/cognito-verification.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/email-templates/cognito-verification.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/fonts/space-age/Space.txt": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/fonts/space-age/Space.txt",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.133Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/fonts/space-age/space age.otf": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/fonts/space-age/space age.otf",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/fonts/space-age/space age.ttf": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/fonts/space-age/space age.ttf",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/app.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/app.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/common.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/common.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/enums.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/enums.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/header.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/header.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/home.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/home.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/login.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/login.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/notifications.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/notifications.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/en/sidebar.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/en/sidebar.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/app.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/app.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/common.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/common.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/enums.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/enums.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/header.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/header.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/home.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/home.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/login.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/login.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/notifications.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/notifications.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/i18n/pt/sidebar.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/i18n/pt/sidebar.json",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/404-error-idea.gif": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/404-error-idea.gif",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/bronze.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/bronze.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/dirty.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/dirty.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/errorimg.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/errorimg.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/gold.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/gold.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/login-bg.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/login-bg.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/login_background.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/login_background.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/maintenance.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/maintenance.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/maintenance2.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/maintenance2.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/piggy.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/piggy.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/profilebg.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/profilebg.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/silver.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/silver.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/track-bg.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/track-bg.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/unlimited-bg.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/unlimited-bg.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/website-under-construction.gif": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/website-under-construction.gif",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/backgrounds/welcome-bg2.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/backgrounds/welcome-bg2.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/breadcrumb/ChatBc.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/breadcrumb/ChatBc.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/breadcrumb/emailSv.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/breadcrumb/emailSv.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/flag/icon-flag-br.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/flag/icon-flag-br.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/flag/icon-flag-en.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/flag/icon-flag-en.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/flag/icon-flag-es.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/flag/icon-flag-es.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/flag/icon-flag-fr.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/flag/icon-flag-fr.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/logos/avancaLogin.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/logos/avancaLogin.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/logos/avancapj.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/logos/avancapj.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/logos/logo.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/logos/logo.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/empty-shopping-bag.gif": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/empty-shopping-bag.gif",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/empty-shopping-cart.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/empty-shopping-cart.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/payment-complete.gif": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/payment-complete.gif",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/payment.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/payment.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/product-1.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/product-1.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/product-2.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/product-2.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/product-3.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/product-3.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/product-4.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/product-4.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s1.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s1.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s10.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s10.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s11.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s11.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s12.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s12.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s2.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s2.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s3.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s3.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s4.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s4.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s5.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s5.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s6.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s6.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s7.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s7.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s8.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s8.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/s9.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/s9.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/products/trash.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/products/trash.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/bot.png": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/bot.png",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-1.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-1.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-10.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-10.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-2.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-2.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-3.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-3.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-4.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-4.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-5.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-5.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-6.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-6.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-7.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-7.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-8.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-8.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/profile/user-9.jpg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/profile/user-9.jpg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/facebook-icon.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/facebook-icon.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/google-icon.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/google-icon.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-account.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-account.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-briefcase.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-briefcase.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-chat.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-chat.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-connect.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-connect.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-application.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-application.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-cart.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-cart.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-chat.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-chat.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-date.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-date.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-invoice.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-invoice.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-lifebuoy.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-lifebuoy.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-message-box.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-message-box.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-dd-mobile.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-dd-mobile.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-favorites.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-favorites.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-inbox.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-inbox.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-mailbox.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-mailbox.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-manufacturing.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-manufacturing.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-master-card-2.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-master-card-2.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-master-card.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-master-card.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-office-bag-2.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-office-bag-2.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-office-bag.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-office-bag.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-paypal.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-paypal.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-pie.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-pie.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-speech-bubble.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-speech-bubble.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-tasks.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-tasks.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-user-male.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-user-male.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icon-whatsApp.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icon-whatsApp.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/icons8-microsoft.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/icons8-microsoft.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/mastercard.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/mastercard.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/images/svgs/paypal.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/images/svgs/paypal.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/_app.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/_app.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/_container.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/_container.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/_variables.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/_variables.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_blogs.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_blogs.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_calendar.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_calendar.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_chat.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_chat.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_contact-list.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_contact-list.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_courses.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_courses.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_detail-card.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_detail-card.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_ecommerce.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_ecommerce.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.443Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_email.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_email.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_kanban.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_kanban.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_timepicker.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_timepicker.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/apps/_todo.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/apps/_todo.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/dark/_dark.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/dark/_dark.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/grid/_grid.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/grid/_grid.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/grid/_mixins.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/grid/_mixins.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/grid/_variables.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/grid/_variables.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_border-color.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_border-color.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_border.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_border.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_color.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_color.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_custom-flex.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_custom-flex.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_display.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_display.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_flexbox.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_flexbox.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_functions.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_functions.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_icon-size.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_icon-size.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_index.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_index.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_rounded.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_rounded.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_spacing.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_spacing.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_text.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_text.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/helpers/_variables.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/helpers/_variables.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/horizontal/_horizontal.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/horizontal/_horizontal.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/layouts/_breacrumb.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/layouts/_breacrumb.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/layouts/_customizer.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/layouts/_customizer.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/layouts/_header.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/layouts/_header.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/layouts/_layouts.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/layouts/_layouts.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/layouts/_sidebar.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/layouts/_sidebar.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/layouts/_transitions.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/layouts/_transitions.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_autocomplete.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_autocomplete.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_badge.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_badge.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_button-toggle.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_button-toggle.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_button.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_button.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_card.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_card.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_checkbox.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_checkbox.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_chip.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_chip.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_datepicker.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_datepicker.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_dialog.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_dialog.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_drawer.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_drawer.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_expansion.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_expansion.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_fab.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_fab.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_form-field.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_form-field.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_icon.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_icon.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_index.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_index.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_list.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_list.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_menu.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_menu.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_paginator.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_paginator.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_progress.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_progress.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_radio.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_radio.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_stepper.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_stepper.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_tab.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_tab.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_table.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_table.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_theme.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_theme.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_toolbar.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_toolbar.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_tree.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_tree.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/override-component/_typography.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/override-component/_typography.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/pages/_auth.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/pages/_auth.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/rtl/_rtl.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/rtl/_rtl.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/style.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/style.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/theme-variables/_dark-theme-variables.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/theme-variables/_dark-theme-variables.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/theme-variables/_default-variables.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/theme-variables/_default-variables.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/assets/scss/theme-variables/_light-theme-variables.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/assets/scss/theme-variables/_light-theme-variables.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/guards/auth.guard.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/guards/auth.guard.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/guards/onboarding.guard.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/guards/onboarding.guard.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/guards/provider.guard.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/guards/provider.guard.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/handlers/global-error.handler.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/handlers/global-error.handler.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/interceptors/auth/auth.interceptor.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/interceptors/auth/auth.interceptor.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/interceptors/errors/error.interceptor.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/interceptors/errors/error.interceptor.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/interceptors/loading/loading.interceptor.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/interceptors/loading/loading.interceptor.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/interceptors/request/request.interceptor.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/interceptors/request/request.interceptor.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/interceptors/response/response-feedback.interceptor.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/interceptors/response/response-feedback.interceptor.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/amplify.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/amplify.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/appointment-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/appointment-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/auth.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/auth.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/condominium-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/condominium-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/filter.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/filter.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/language.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/language.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/loading.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/loading.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/notification-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/notification-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/notification-center.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/notification-center.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/onboarding.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/onboarding.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/permission.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/permission.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/push-subscription.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/push-subscription.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/request.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/request.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/review-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/review-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/schedule-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/schedule-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/service-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/service-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/snack-bar.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/snack-bar.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/stripe-connect-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/stripe-connect-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/theme.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/theme.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/core/services/user-api.service.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/core/services/user-api.service.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/callback/auth-callback.components.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/callback/auth-callback.components.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/callback/auth-callback.components.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/callback/auth-callback.components.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/confirm-email/confirm-email.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/confirm-email/confirm-email.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/confirm-email/confirm-email.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/confirm-email/confirm-email.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/forgot-password/forgot-password.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/forgot-password/forgot-password.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/forgot-password/forgot-password.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/forgot-password/forgot-password.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/login/login.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/login/login.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/login/login.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/login/login.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/register/register.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/register/register.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/auth/register/register.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/auth/register/register.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/dashboard/dashboard.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/dashboard/dashboard.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/dashboard/dashboard.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/dashboard/dashboard.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/legal/legal.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/legal/legal.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/legal/privacy-policy.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/legal/privacy-policy.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/legal/privacy-policy.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/legal/privacy-policy.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/legal/terms-of-use.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/legal/terms-of-use.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/legal/terms-of-use.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/legal/terms-of-use.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/appointments/appointments-page/appointments-page.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/appointments/appointments-page/appointments-page.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/appointments/appointments-page/appointments-page.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/appointments/appointments-page/appointments-page.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/appointments/appointments-page/appointments-page.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/appointments/appointments-page/appointments-page.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-filters/customer-filters.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-filters/customer-filters.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-filters/customer-filters.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-filters/customer-filters.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-filters/customer-filters.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-filters/customer-filters.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-hero/customer-hero.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-hero/customer-hero.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-hero/customer-hero.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-hero/customer-hero.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-hero/customer-hero.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-hero/customer-hero.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-service-details/customer-service-details-dialog.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-service-details/customer-service-details-dialog.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-service-details/customer-service-details.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-service-details/customer-service-details.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-service-details/customer-service-details.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-service-details/customer-service-details.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/components/customer-service-details/customer-service-details.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/components/customer-service-details/customer-service-details.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/customer-dashboard.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/customer-dashboard.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/customer-dashboard.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/customer-dashboard.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/customer-dashboard.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/customer-dashboard.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/customer.constants.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/customer.constants.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/pipes/can-cancel-as-customer.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/pipes/can-cancel-as-customer.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/pipes/can-pay-appointment.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/pipes/can-pay-appointment.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/pipes/customer-service-filter.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/pipes/customer-service-filter.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/customer/pipes/rating-label.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/customer/pipes/rating-label.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/provider/analytics/service-analytics.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/provider/analytics/service-analytics.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/provider/analytics/service-analytics.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/provider/analytics/service-analytics.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/provider/analytics/service-analytics.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/provider/analytics/service-analytics.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/provider/provider-dashboard.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/provider/provider-dashboard.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/provider/provider-dashboard.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/provider/provider-dashboard.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/mural/provider/provider-dashboard.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/mural/provider/provider-dashboard.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/onboarding/condominium/condominium-onboarding.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/onboarding/condominium/condominium-onboarding.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/onboarding/condominium/condominium-onboarding.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/onboarding/condominium/condominium-onboarding.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/onboarding/condominium/condominium-onboarding.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/onboarding/condominium/condominium-onboarding.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/pages/not-found/not-found.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/pages/not-found/not-found.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/payment/payment-cancel.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/payment/payment-cancel.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/payment/payment-success.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/payment/payment-success.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/profile/profile.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/profile/profile.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/profile/profile.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/profile/profile.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/features/profile/profile.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/features/profile/profile.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/layout/blank/blank.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/layout/blank/blank.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/layout/blank/blank.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/layout/blank/blank.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/layout/blank/blank.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/layout/blank/blank.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/layout/full/full.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/layout/full/full.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/layout/full/full.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/layout/full/full.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/layout/full/full.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/layout/full/full.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/appointment-calendar-picker/appointment-calendar-picker.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/appointment-calendar-picker/appointment-calendar-picker.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/appointments/appointment-kanban/appointment-kanban.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/appointments/appointment-kanban/appointment-kanban.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/appointments/appointment-panel/appointment-panel.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/appointments/appointment-panel/appointment-panel.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/appointments/appointment-panel/appointment-panel.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/appointments/appointment-panel/appointment-panel.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/appointments/appointment-panel/appointment-panel.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/appointments/appointment-panel/appointment-panel.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/base-filter/base-filter.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/base-filter/base-filter.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/bottom-nav/bottom-nav.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/bottom-nav/bottom-nav.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/bottom-nav/bottom-nav.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/bottom-nav/bottom-nav.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/bottom-nav/bottom-nav.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/bottom-nav/bottom-nav.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/carousel/carousel.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/carousel/carousel.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/carousel/carousel.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/carousel/carousel.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/carousel/carousel.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/carousel/carousel.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/custom-carousel/custom-carousel.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/custom-carousel/custom-carousel.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/custom-carousel/custom-carousel.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/custom-carousel/custom-carousel.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/custom-carousel/custom-carousel.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/custom-carousel/custom-carousel.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/dialog-action/dialog-action.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/dialog-action/dialog-action.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/dialog-action/dialog-action.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/dialog-action/dialog-action.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/dialog-confirmation/dialog-confirmation.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/dialog-confirmation/dialog-confirmation.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/dialog-confirmation/dialog-confirmation.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/dialog-confirmation/dialog-confirmation.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/empty-state/empty-state.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/empty-state/empty-state.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/empty-state/empty-state.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/empty-state/empty-state.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/empty-state/empty-state.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/empty-state/empty-state.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/file-upload/file-upload.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/file-upload/file-upload.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/file-upload/file-upload.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/file-upload/file-upload.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/full-calendar/full-calendar.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/full-calendar/full-calendar.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/full-calendar/full-calendar.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/full-calendar/full-calendar.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/generic-tab/generic-tab.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/generic-tab/generic-tab.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/generic-tab/generic-tab.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/generic-tab/generic-tab.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/historie-activity/activity-modal/activity-modal.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/historie-activity/activity-modal/activity-modal.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/historie-activity/activity-modal/activity-modal.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/historie-activity/activity-modal/activity-modal.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/historie-activity/activity-modal/activity-modal.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/historie-activity/activity-modal/activity-modal.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/historie-activity/activity.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/historie-activity/activity.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/historie-activity/activity.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/historie-activity/activity.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/loading-state/loading-state.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/loading-state/loading-state.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/loading-state/loading-state.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/loading-state/loading-state.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/loading-state/loading-state.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/loading-state/loading-state.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/loading/loading.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/loading/loading.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/mural-topbar/mural-topbar.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/mural-topbar/mural-topbar.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/mural-topbar/mural-topbar.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/mural-topbar/mural-topbar.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/mural-topbar/mural-topbar.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/mural-topbar/mural-topbar.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/notifications/notification-bell.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/notifications/notification-bell.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/notifications/notification-panel.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/notifications/notification-panel.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/notifications/notification-panel.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/notifications/notification-panel.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/notifications/notification-panel.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/notifications/notification-panel.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/page-loading/page-loading.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/page-loading/page-loading.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/page-loading/page-loading.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/page-loading/page-loading.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/page-loading/page-loading.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/page-loading/page-loading.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/payment-method-dialog/payment-method-dialog.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/payment-method-dialog/payment-method-dialog.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/payment-method-dialog/payment-method-dialog.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/payment-method-dialog/payment-method-dialog.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/payment-method-dialog/payment-method-dialog.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/payment-method-dialog/payment-method-dialog.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/pix-qr-dialog/pix-qr-dialog.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/pix-qr-dialog/pix-qr-dialog.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/pix-qr-dialog/pix-qr-dialog.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/pix-qr-dialog/pix-qr-dialog.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/pix-qr-dialog/pix-qr-dialog.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/pix-qr-dialog/pix-qr-dialog.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/rating-stars/rating-stars.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/rating-stars/rating-stars.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/rating-stars/rating-stars.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/rating-stars/rating-stars.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/rating-stars/rating-stars.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/rating-stars/rating-stars.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/service-card/service-card.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/service-card/service-card.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/service-card/service-card.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/service-card/service-card.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/service-card/service-card.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/service-card/service-card.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/skeleton/skeleton.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/skeleton/skeleton.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/skeleton/skeleton.component.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/skeleton/skeleton.component.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/skeleton/skeleton.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/skeleton/skeleton.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/status-badge/status-badge.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/status-badge/status-badge.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/status/status.component.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/status/status.component.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/status/status.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/status/status.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/terms-acceptance-dialog/terms-acceptance-dialog.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/terms-acceptance-dialog/terms-acceptance-dialog.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/weekly-availability-picker/weekly-availability-picker.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/weekly-availability-picker/weekly-availability-picker.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/categories.constants.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/categories.constants.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/import-base.constant.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/import-base.constant.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/local-storage.constant.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/local-storage.constant.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/path.constant.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/path.constant.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/permissions.constant.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/permissions.constant.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/route-paths.constant.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/route-paths.constant.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/constant/users.constant.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/constant/users.constant.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/directive/cep.directive.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/directive/cep.directive.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/directive/dnd.directive.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/directive/dnd.directive.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/datetime.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/datetime.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/file.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/file.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/form-validator.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/form-validator.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/form.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/form.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/iconMap.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/iconMap.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/index.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/index.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/leadscore.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/leadscore.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/mask.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/mask.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/request.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/request.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/string.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/string.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/style.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/style.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/translate-loader.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/translate-loader.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/translate-resolve.helper.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/translate-resolve.helper.component.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/helpers/validator.helper.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/helpers/validator.helper.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/interfaces/base-table.interface.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/interfaces/base-table.interface.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/can.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/can.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/category-label.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/category-label.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/date-between.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/date-between.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/filter.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/filter.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/nested-value.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/nested-value.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/new-line.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/new-line.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/safeUrl.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/safeUrl.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/pipes/truncate.pipe.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/pipes/truncate.pipe.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/acl.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/acl.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/activity-log.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/activity-log.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/address-data.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/address-data.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/admin.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/admin.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/availability.types.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/availability.types.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/company.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/company.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/condominium.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/condominium.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/image-path.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/image-path.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/index.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/index.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/onboarding.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/onboarding.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/provider.types.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/provider.types.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.444Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/response.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/response.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/storage-file.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/storage-file.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/unit.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/unit.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/types/user.type.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/types/user.type.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/utils/appointment-status.util.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/utils/appointment-status.util.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/utils/object-path.util.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/utils/object-path.util.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/environments/environments.prod.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/environments/environments.prod.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/environments/environments.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/environments/environments.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/index.html": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/index.html",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/main.server.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/main.server.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/main.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/main.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/material.module.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/material.module.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/server.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/server.ts",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/styles.scss": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/styles.scss",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-21T16:31:14.445Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_INEXISTENTE::observabilidade-do-frontend::T-003": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "observabilidade-do-frontend",
+      "ref": "T-003",
+      "ocorrencias": 4,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_PROVA::observabilidade-do-frontend::AC-021": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-021",
+      "ocorrencias": 2,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_PROVA::observabilidade-do-frontend::AC-022": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-022",
+      "ocorrencias": 2,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_PROVA::observabilidade-do-frontend::AC-023": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-023",
+      "ocorrencias": 2,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "AC_SEM_PROVA::observabilidade-do-frontend::AC-024": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "observabilidade-do-frontend",
+      "ref": "AC-024",
+      "ocorrencias": 2,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:38:29.725Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/build-env/inject.d.mts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/build-env/inject.d.mts",
+      "ocorrencias": 4,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:39:37.773Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/build-env/inject.mjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/build-env/inject.mjs",
+      "ocorrencias": 4,
+      "primeiraVez": "2026-08-21T16:38:22.335Z",
+      "ultimaVez": "2026-08-21T16:39:37.773Z",
+      "gitRev": "1fdd63b"
+    },
+    "ARQUIVO_ORFAO::—::src/app/shared/components/base-component/base.component.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/app/shared/components/base-component/base.component.ts",
+      "ocorrencias": 3,
+      "primeiraVez": "2026-08-21T16:39:37.448Z",
+      "ultimaVez": "2026-08-21T16:40:17.134Z",
+      "gitRev": "1fdd63b"
+    }
+  }
+}
