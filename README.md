@@ -24,16 +24,68 @@ O backend fica em [`virtual-mural-backend`](https://github.com/Igornodari/virtua
 
 ## Rodando localmente
 
-**Pré-requisitos:** Node.js 22+ e o backend rodando em `http://localhost:3000`.
+**Pré-requisitos:** Node.js 22+ e o backend rodando em `http://localhost:3001`
+(é a porta que o `environments.ts` espera, não 3000).
 
 ```bash
 npm install
 npm start          # http://localhost:4200
 ```
 
-O `environments.ts` já aponta para o backend local. Para apontar para outro
-ambiente, edite `src/environments/environments.ts` — os valores são **embutidos
-no build**, não lidos de variáveis de ambiente.
+Para apontar para outro ambiente, edite `src/environments/environments.ts` — os
+valores são **embutidos no build**, não lidos de variáveis de ambiente.
+
+### A pilha completa, com pagamento de mentira
+
+Para exercitar o fluxo de ponta a ponta (agendar → pagar → cancelar com
+estorno) sem mexer em dinheiro real:
+
+**1. Banco e broker** — no repositório do backend:
+
+```bash
+docker compose up -d postgres rabbitmq
+```
+
+**2. Configuração do backend** — copie `.env.example` para `.env` e ajuste:
+
+```bash
+PORT=3001
+DB_SYNC=true              # ver o aviso abaixo
+CORS_ORIGIN=http://localhost:4200
+STRIPE_SECRET_KEY=sk_test_...      # painel do Stripe em Test mode
+STRIPE_PUBLISHABLE_KEY=pk_test_...
+STRIPE_WEBHOOK_SECRET=whsec_...    # vem do `stripe listen`, passo 4
+```
+
+Os valores do Cognito ficam como estão: **não há autenticação local**, o login
+usa o mesmo pool do ambiente publicado.
+
+> **`DB_SYNC=true` no local, e não `false`.** As migrations do projeto não
+> constroem um banco do zero — não existe migration que crie as tabelas base, e
+> a cadeia nem sequer é reexecutável (uma delas referencia uma coluna que outra
+> removeu). Localmente o schema vem das entidades. Em produção segue `false`.
+
+**3. Backend:**
+
+```bash
+npm install && npm run start:dev
+```
+
+**4. Webhook do Stripe** — este passo é o que costuma faltar. Sem ele o
+pagamento nunca sai de `awaiting_payment`, porque é o webhook que confirma:
+
+```bash
+stripe login
+stripe listen --forward-to localhost:3001/api/v1/stripe/webhook
+```
+
+O comando imprime um `whsec_...` — é ele que vai no `STRIPE_WEBHOOK_SECRET`.
+Reinicie o backend depois de colar.
+
+**5. Frontend** — aponte `environments.ts` para a chave publicável de teste e
+suba com `npm start`.
+
+Cartão de teste: `4242 4242 4242 4242`, qualquer validade futura e CVC.
 
 ### Scripts
 
