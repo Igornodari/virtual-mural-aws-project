@@ -254,7 +254,7 @@
       <tr><th>Variável</th><th>Obrig.</th><th>Observação</th></tr>
       <tr><td><code>NODE_ENV</code></td><td>sim</td><td><code>production</code> — também desliga o Swagger</td></tr>
       <tr><td><code>DATABASE_URL</code></td><td>auto</td><td>Injetado pelo plugin PostgreSQL</td></tr>
-      <tr><td><code>DB_SYNC</code></td><td>sim</td><td><b>Sempre <code>false</code></b>. O default no código já é <code>false</code>; as tabelas vêm das migrations</td></tr>
+      <tr><td><code>DB_SYNC</code></td><td>sim</td><td><b>Sempre <code>false</code> em produção.</b> O default no código já é <code>false</code>. <b>Atenção:</b> as tabelas NÃO vêm das migrations — veja o aviso abaixo</td></tr>
       <tr><td><code>COGNITO_USER_POOL_ID</code></td><td>sim</td><td>Pool do Cognito em <code>sa-east-1</code></td></tr>
       <tr><td><code>COGNITO_CLIENT_ID</code></td><td>sim</td><td>App client sem secret (SPA)</td></tr>
       <tr><td><code>AWS_REGION</code></td><td>sim</td><td><code>sa-east-1</code></td></tr>
@@ -272,6 +272,25 @@
       <tr><td><code>SENTRY_DSN</code></td><td>rec.</td><td>Sem isso os erros de produção ficam cegos</td></tr>
       <tr><td><code>SES_FROM_EMAIL</code></td><td>opc.</td><td>Remetente verificado no SES</td></tr>
     </table>
+
+    <div class="note bad">
+      <b>As migrations não reconstroem um banco do zero.</b> Não existe migration
+      que crie as tabelas base (<span class="mono">users</span>,
+      <span class="mono">services</span>, <span class="mono">appointments</span> e
+      companhia) — o schema nasceu de <span class="mono">synchronize: true</span> em
+      algum momento, e o histórico só tem alterações incrementais a partir dali.
+      <br><br>
+      A cadeia também não é reexecutável: a migration
+      <span class="mono">AddIsProviderToUsers</span> referencia a coluna
+      <span class="mono">roleInCondominium</span>, que uma migration posterior
+      removeu e que não existe mais nas entidades — rodar a sequência num banco
+      novo falha ali.
+      <br><br>
+      Na prática, <b>o banco de produção não pode ser recriado a partir do
+      código</b>, e um ambiente novo só sobe com
+      <span class="mono">DB_SYNC=true</span>, ignorando as migrations. Está
+      registrado na fila de execução como item a resolver.
+    </div>
 
     <div class="note bad">
       <b>Nunca suba um <span class="mono">.env</span> com valores reais para o Git.</b>
