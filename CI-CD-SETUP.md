@@ -1,150 +1,144 @@
-# CI/CD — Guia de configuração e Git Flow
+# CI/CD e Git Flow — Frontend
 
-## Estrutura de branches (Git Flow)
+## Estrutura de branches
 
 ```
-main          ← produção (protegida, merge apenas via PR de release/* ou hotfix/*)
-develop       ← integração contínua (protegida, merge via PR de feature/*)
+master        ← produção (protegida; merge apenas via PR)
+develop       ← integração contínua
 release/x.y.z ← preparação de release (criada a partir de develop)
 feature/*     ← novas funcionalidades (criadas a partir de develop)
-bugfix/*      ← correções em develop (criadas a partir de develop)
-hotfix/*      ← correções urgentes em produção (criadas a partir de main)
-chore/*       ← tarefas técnicas, configs, docs
+bugfix/*      ← correções em develop
+hotfix/*      ← correções urgentes em produção (criadas a partir de master)
+chore/*       ← tarefas técnicas, configuração, documentação
 ```
+
+> A branch de produção chama-se **`master`**, não `main`. Os workflows disparam
+> em `master` — usar `main` em script ou documentação não vai funcionar.
+
+O `pr-validation.yml` **rejeita qualquer PR cuja branch de origem não siga esse
+padrão**, e a checagem roda antes de lint e teste. Uma branch `claude/algo` ou
+`minha-branch` falha imediatamente, sem executar mais nada.
 
 ---
 
 ## Fluxo de trabalho
 
 ### Nova feature
+
 ```bash
-git checkout develop
-git pull origin develop
-git checkout -b feature/nome-da-feature
+git checkout develop && git pull origin develop
+git checkout -b feature/SCRUM-00-descricao-curta
 
 # ... desenvolve ...
 
-git add .
 git commit -m "feat: descrição da mudança"
-git push origin feature/nome-da-feature
-# Abrir PR: feature/nome-da-feature → develop
+git push -u origin feature/SCRUM-00-descricao-curta
+# PR: feature/* → develop
 ```
 
 ### Release
+
 ```bash
-git checkout develop
-git pull origin develop
-git checkout -b release/1.2.0
+git checkout develop && git pull origin develop
+git checkout -b release/1.5.0
 
-# Bump de versão no package.json
-git commit -m "chore: bump version to 1.2.0"
-git push origin release/1.2.0
+# bump de versão no package.json
+git commit -m "chore: bump version to 1.5.0"
+git push -u origin release/1.5.0
 
-# PR 1: release/1.2.0 → main   (dispara deploy produção)
-# PR 2: release/1.2.0 → develop (sincroniza develop)
+# PR 1: release/1.5.0 → master    (a Vercel publica em produção)
+# PR 2: release/1.5.0 → develop   (sincroniza de volta)
 
-# Após merge na main:
-git checkout main && git pull
-git tag -a v1.2.0 -m "Release v1.2.0"
-git push origin v1.2.0
+git checkout master && git pull
+git tag -a v1.5.0 -m "Release v1.5.0"
+git push origin v1.5.0            # dispara release.yml
 ```
 
 ### Hotfix
+
 ```bash
-git checkout main
-git pull origin main
+git checkout master && git pull origin master
 git checkout -b hotfix/descricao-do-bug
-
 git commit -m "fix: corrige bug urgente"
-git push origin hotfix/descricao-do-bug
+git push -u origin hotfix/descricao-do-bug
 
-# PR 1: hotfix/* → main
+# PR 1: hotfix/* → master
 # PR 2: hotfix/* → develop
 ```
 
 ---
 
-## Pipelines por evento
+## Pipelines
 
-| Evento | Workflow disparado | Jobs executados |
+| Workflow | Dispara em | O que faz |
 |---|---|---|
-| PR aberto para `develop` ou `main` | `pr-validation.yml` | lint, test, build, valida nome da branch |
-| Push em `develop` | `ci-cd.yml` | lint → test → build → **deploy S3 dev** → invalida CloudFront dev |
-| Push em `release/*` | `ci-cd.yml` | lint → test → build (sem deploy) |
-| Push em `main` | `ci-cd.yml` | lint → test → build → **deploy S3 prod** → invalida CloudFront prod |
+| `pr-validation.yml` | Qualquer PR (aberto, atualizado, reaberto) | Valida o nome da branch → lint → type check → testes |
+| `ci-cd.yml` | Push em `develop`, `master` ou `release/**`; PR para `develop` | `npm ci` → lint → `npm run test:ci` → build de produção → publica o artefato do build |
+| `release.yml` | Push de tag `v*.*.*` | Gera a release no GitHub |
+
+### O deploy não está nesta esteira
+
+**A publicação é feita pela integração da Vercel com o GitHub**, não pelo GitHub
+Actions. A Vercel observa o repositório por conta própria: cada push em `master`
+vira deploy de produção e cada PR ganha uma URL de pré-visualização.
+
+Consequência prática: a esteira do Actions ficar verde **não** significa que o
+deploy foi bem. E um deploy pode acontecer mesmo com a esteira vermelha, porque
+são dois sistemas independentes. Para investigar problema de publicação, o lugar
+é o painel da Vercel, não a aba Actions.
+
+> Versões anteriores deste documento descreviam deploy em S3 com invalidação de
+> CloudFront, além de secrets de AWS e uma política IAM. **Nada disso existe** na
+> esteira atual — o frontend nunca foi publicado em S3. As seções foram removidas
+> para não induzir a erro.
 
 ---
 
-## Secrets necessários no GitHub
+## Segredos
 
-Vá em: **Settings → Secrets and variables → Actions → New repository secret**
+O workflow do frontend **não precisa de nenhum secret do GitHub** — ele só instala,
+verifica e compila.
 
-| Secret | Descrição |
-|---|---|
-| `AWS_ACCESS_KEY_ID` | Access key do IAM User de CI |
-| `AWS_SECRET_ACCESS_KEY` | Secret da access key |
-| `CLOUDFRONT_DIST_ID_PROD` | ID da distribuição CloudFront de produção |
-| `CLOUDFRONT_DIST_ID_DEV` | ID da distribuição CloudFront de desenvolvimento |
+A configuração que o app carrega em produção fica em
+`src/environments/environments.prod.ts`, **embutida no build**. Variável definida
+no painel da Vercel não chega até esse arquivo. Se a URL da API, a chave publicável
+do Stripe ou o DSN do Sentry precisam mudar, a mudança é no código, commitada.
 
-### Política IAM mínima para o CI (frontend)
+| Valor | Onde vive | Sensível? |
+|---|---|---|
+| `apiBaseUrl` | `environments.prod.ts` | Não |
+| `stripePublishableKey` (`pk_live_…`) | `environments.prod.ts` | Não — chave publicável é pública por desenho |
+| `userPoolId`, `userPoolWebClientId` | `environments.prod.ts` | Não — identificadores públicos do Cognito |
+| `sentryDsn` | `environments.prod.ts` | Não — mas hoje está **vazio**, então o frontend não reporta erro em produção |
 
-```json
-{
-  "Version": "2012-10-17",
-  "Statement": [
-    {
-      "Sid": "S3Deploy",
-      "Effect": "Allow",
-      "Action": [
-        "s3:PutObject",
-        "s3:GetObject",
-        "s3:DeleteObject",
-        "s3:ListBucket"
-      ],
-      "Resource": [
-        "arn:aws:s3:::virtual-mural-frontend-prod",
-        "arn:aws:s3:::virtual-mural-frontend-prod/*",
-        "arn:aws:s3:::virtual-mural-frontend-dev",
-        "arn:aws:s3:::virtual-mural-frontend-dev/*"
-      ]
-    },
-    {
-      "Sid": "CloudFrontInvalidate",
-      "Effect": "Allow",
-      "Action": "cloudfront:CreateInvalidation",
-      "Resource": "*"
-    }
-  ]
-}
-```
-
----
-
-## Variáveis a ajustar no ci-cd.yml
-
-```yaml
-env:
-  AWS_REGION: us-east-1
-  S3_BUCKET_PROD: virtual-mural-frontend-prod   # nome do seu bucket S3 de produção
-  S3_BUCKET_DEV: virtual-mural-frontend-dev     # nome do seu bucket S3 de dev
-```
-
-> O nome do output do Angular build está como `dist/aws-frontend/browser/`.
-> Confirme em `angular.json → projects.aws-frontend.architect.build.options.outputPath`
-> e ajuste o caminho no `aws s3 sync` se necessário.
+Uma chave **secreta** (`sk_live_…`) nunca deve aparecer neste repositório. Vale
+ligar um verificador de segredos na esteira para eliminar a classe do problema.
 
 ---
 
 ## Proteção de branches recomendada
 
-Em **Settings → Branches → Add rule**:
+**Settings → Branches → Add rule**
 
-**Para `main`:**
-- ✅ Require a pull request before merging
-- ✅ Require approvals: 1
-- ✅ Require status checks: `Lint, Test & Build`
-- ✅ Do not allow bypassing
+Para `master`:
+- Exigir pull request antes do merge
+- Exigir 1 aprovação
+- Exigir os checks `Lint, Test & Build` e `Validate PR`
+- Não permitir bypass
 
-**Para `develop`:**
-- ✅ Require a pull request before merging
-- ✅ Require status checks: `Lint, Test & Build`
+Para `develop`:
+- Exigir pull request antes do merge
+- Exigir os checks `Lint, Test & Build` e `Validate PR`
+
+---
+
+## Dívida conhecida na esteira
+
+| Item | Situação |
+|---|---|
+| **Sem piso de cobertura** | Não há `coverageThreshold` configurado. A esteira aprova uma alteração que derruba a cobertura. |
+| **Deploy fora do Actions** | Sem porta de qualidade antes da publicação: a Vercel publica independentemente do resultado da esteira. |
+| **Sem verificador de segredos** | Nada impede que uma chave secreta seja commitada. |
+
+Esses itens estão no plano de desenvolvimento, em `PLANO-DESENVOLVIMENTO.md`
+no repositório do backend.

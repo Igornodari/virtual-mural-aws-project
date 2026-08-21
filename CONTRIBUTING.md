@@ -27,26 +27,34 @@ Toda branch de trabalho deve ser criada a partir da `develop` seguindo o padrão
 
 | Tipo | Quando usar | Exemplo |
 |---|---|---|
-| `feature/` | Nova funcionalidade | `feature/mural-card-provider` |
-| `fix/` | Correção de bug | `fix/onboarding-redirect-loop` |
-| `hotfix/` | Correção urgente em produção (parte da `master`) | `hotfix/login-crash-ios` |
-| `refactor/` | Refatoração sem mudança de comportamento | `refactor/auth-service-cleanup` |
-| `chore/` | Tarefas de manutenção (deps, CI, config) | `chore/update-angular-material` |
-| `docs/` | Apenas documentação | `docs/readme-setup-guide` |
+| `feature/` | Nova funcionalidade | `feature/provider-service-form` |
+| `bugfix/` | Correção de bug em `develop` | `bugfix/onboarding-redirect-loop` |
+| `hotfix/` | Correção urgente em produção (sai da `master`) | `hotfix/login-crash-ios` |
+| `release/` | Preparação de release | `release/1.5.0` |
+| `chore/` | Manutenção: dependências, CI, configuração, **documentação e refatoração** | `chore/update-angular-material` |
+
+> ⚠️ **Esses cinco são os únicos aceitos.** O job `Validate PR` da CI checa o nome
+> da branch com a expressão `^(feature|bugfix|hotfix|release|chore)/.+` e **falha o
+> PR antes de rodar lint e teste** se não casar.
+>
+> Em particular, `fix/`, `refactor/` e `docs/` — que versões anteriores deste guia
+> recomendavam — **são rejeitados**. Use `bugfix/` para correção e `chore/` para
+> refatoração e documentação. Há branches antigas no repositório com esses prefixos;
+> elas são anteriores ao gate.
 
 ### Exemplos práticos
 
 ```bash
 # Nova feature
-git checkout develop
+git checkout develop && git pull origin develop
 git checkout -b feature/provider-service-form
 
 # Correção de bug
-git checkout develop
-git checkout -b fix/customer-search-filter
+git checkout develop && git pull origin develop
+git checkout -b bugfix/customer-search-filter
 
 # Hotfix em produção
-git checkout master
+git checkout master && git pull origin master
 git checkout -b hotfix/token-expiry-crash
 ```
 
@@ -60,8 +68,8 @@ master  ←───────────────────────
 develop ←── PR (feature/fix prontos)
   │
   ├── feature/mural-card-provider
-  ├── fix/onboarding-redirect-loop
-  └── refactor/auth-service-cleanup
+  ├── bugfix/onboarding-redirect-loop
+  └── chore/auth-service-cleanup
 ```
 
 ### Passo a passo

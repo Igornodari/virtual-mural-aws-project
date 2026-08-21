@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mural Virtual — Guia de Deploy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #0f1117; color: #e2e8f0; min-height: 100vh;
+    padding: 32px 20px; line-height: 1.55;
+  }
+  .container { max-width: 1080px; margin: 0 auto; }
+
+  .header { text-align: center; margin-bottom: 32px; }
+  .header-badge {
+    display: inline-block; background: #1e40af22; border: 1px solid #3b82f6;
+    color: #60a5fa; font-size: 11px; font-weight: 700; letter-spacing: 2px;
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .header h1 { font-size: 30px; font-weight: 700; margin-bottom: 8px; color: #f8fafc; }
+  .header p { color: #94a3b8; font-size: 15px; }
+  .header .stamp { color: #64748b; font-size: 12px; margin-top: 10px; }
+
+  .tabs {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    margin-bottom: 28px;
+  }
+  .tab {
+    background: #1a1d27; border: 1px solid #2a2f3e; color: #94a3b8;
+    padding: 9px 16px; border-radius: 8px; cursor: pointer; font-size: 13px;
+    font-weight: 600; transition: all .15s; user-select: none;
+  }
+  .tab:hover { border-color: #3b82f6; color: #cbd5e1; }
+  .tab.active { background: #1e40af22; border-color: #3b82f6; color: #60a5fa; }
+  .panel { display: none; }
+  .panel.active { display: block; animation: fade .2s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; } }
+
+  .layer {
+    background: #151822; border: 1px solid #252a37; border-radius: 14px;
+    padding: 20px; margin-bottom: 18px;
+  }
+  .layer-title {
+    font-size: 15px; font-weight: 700; color: #f1f5f9; margin-bottom: 4px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .layer-sub { color: #64748b; font-size: 12.5px; margin-bottom: 16px; }
+
+  .grid { display: grid; gap: 12px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+  .card {
+    background: #1a1d27; border: 1px solid #2a2f3e; border-radius: 10px;
+    padding: 14px;
+  }
+  .card-head {
+    display: flex; align-items: center; gap: 8px; margin-bottom: 4px;
+    font-weight: 700; font-size: 13.5px; color: #e2e8f0;
+  }
+  .card-sub { color: #64748b; font-size: 11.5px; margin-bottom: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    background: #0f1117; border: 1px solid #2a2f3e; border-radius: 6px;
+    padding: 4px 8px; font-size: 11.5px; color: #94a3b8;
+    font-family: 'SF Mono', Consolas, monospace;
+  }
+  .chip.new { border-color: #3b82f6; color: #93c5fd; }
+  .chip.warn { border-color: #b45309; color: #fbbf24; }
+  .chip.bad { border-color: #b91c1c; color: #fca5a5; }
+
+  .connector {
+    text-align: center; color: #475569; font-size: 12px; margin: 6px 0 14px;
+    letter-spacing: 1px;
+  }
+
+  .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; }
+  .flow-step {
+    flex: 1 1 150px; background: #1a1d27; border: 1px solid #2a2f3e;
+    border-radius: 10px; padding: 12px; text-align: center;
+  }
+  .flow-step .n {
+    display: inline-block; width: 22px; height: 22px; line-height: 22px;
+    border-radius: 50%; background: #1e40af33; color: #60a5fa;
+    font-size: 11px; font-weight: 700; margin-bottom: 6px;
+  }
+  .flow-step .t { font-size: 12.5px; font-weight: 600; color: #e2e8f0; }
+  .flow-step .d { font-size: 11px; color: #64748b; margin-top: 3px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th {
+    background: #1a1d27; color: #94a3b8; text-align: left; padding: 9px 10px;
+    font-size: 11.5px; text-transform: uppercase; letter-spacing: .6px;
+    border-bottom: 1px solid #2a2f3e;
+  }
+  td { padding: 9px 10px; border-bottom: 1px solid #1f2430; color: #cbd5e1; vertical-align: top; }
+  td code, .mono {
+    font-family: 'SF Mono', Consolas, monospace; font-size: 11.5px; color: #93c5fd;
+  }
+
+  .badge {
+    display: inline-block; padding: 3px 9px; border-radius: 999px;
+    font-size: 10.5px; font-weight: 700; letter-spacing: .5px;
+  }
+  .badge-ok { background: #05966922; color: #34d399; border: 1px solid #059669; }
+  .badge-partial { background: #b4530922; color: #fbbf24; border: 1px solid #b45309; }
+  .badge-bad { background: #b91c1c22; color: #fca5a5; border: 1px solid #b91c1c; }
+  .badge-none { background: #47556922; color: #94a3b8; border: 1px solid #475569; }
+
+  .status-card {
+    background: #1a1d27; border: 1px solid #2a2f3e; border-radius: 10px; padding: 14px;
+  }
+  .status-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px; gap: 8px;
+  }
+  .status-title { font-weight: 700; font-size: 13.5px; color: #e2e8f0; }
+  .status-items { display: flex; flex-direction: column; gap: 7px; }
+  .status-item {
+    display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: #94a3b8;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+  .dot-green { background: #10b981; }
+  .dot-yellow { background: #f59e0b; }
+  .dot-red { background: #ef4444; }
+  .dot-gray { background: #475569; }
+
+  .note {
+    background: #1e40af14; border-left: 3px solid #3b82f6; border-radius: 0 8px 8px 0;
+    padding: 12px 14px; margin: 14px 0; font-size: 12.5px; color: #cbd5e1;
+  }
+  .note.warn { background: #b4530914; border-left-color: #f59e0b; }
+  .note.bad { background: #b91c1c14; border-left-color: #ef4444; }
+  .note b { color: #f1f5f9; }
+
+  .step { display: flex; gap: 14px; margin-bottom: 18px; }
+  .step-n {
+    flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+    background: #1e40af33; border: 1px solid #3b82f6; color: #60a5fa;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700;
+  }
+  .step-body { flex: 1; }
+  .step-title { font-weight: 700; font-size: 14px; color: #f1f5f9; margin-bottom: 5px; }
+  .step-text { font-size: 12.5px; color: #94a3b8; }
+  pre {
+    background: #0b0d13; border: 1px solid #252a37; border-radius: 8px;
+    padding: 12px; overflow-x: auto; margin: 10px 0;
+    font-family: 'SF Mono', Consolas, monospace; font-size: 11.5px;
+    color: #cbd5e1; line-height: 1.5;
+  }
+  .footer {
+    margin-top: 36px; padding-top: 18px; border-top: 1px solid #252a37;
+    text-align: center; color: #475569; font-size: 11.5px;
+  }
+  a { color: #60a5fa; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="header-badge">DEPLOY · RAILWAY + VERCEL</div>
+    <h1>🚀 Guia de Deploy</h1>
+    <p>Backend no Railway, frontend na Vercel — passo a passo com as armadilhas já mapeadas</p>
+    <div class="stamp">Atualizado em 21 de agosto de 2026 &middot; gerado a partir da leitura do código na branch master</div>
+  </div>
+  <div class="note warn">
+    <b>Mudou desde a versão anterior deste guia.</b> O projeto agora vive em
+    <b>dois repositórios separados</b> — <span class="mono">virtual-mural-backend</span> e
+    <span class="mono">virtual-mural-aws-project</span> — e não mais num monorepo com
+    <i>root directory</i>. Os passos abaixo já refletem isso.
+  </div>
+
+  <div class="layer">
+    <div class="layer-title">🚂 Parte 1 — Backend (NestJS) no Railway</div>
+    <div class="layer-sub">Deploy via Docker · PostgreSQL gerenciado · cerca de 10 minutos</div>
+
+    <div class="step">
+      <div class="step-n">1</div>
+      <div class="step-body">
+        <div class="step-title">Criar o projeto</div>
+        <div class="step-text">
+          Em <b>railway.app</b>: New Project → Deploy from GitHub repo → selecione
+          <span class="mono">virtual-mural-backend</span>. O Railway encontra o
+          <span class="mono">Dockerfile</span> na raiz automaticamente — não é preciso
+          definir <i>root directory</i>.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">2</div>
+      <div class="step-body">
+        <div class="step-title">Adicionar PostgreSQL</div>
+        <div class="step-text">
+          + New → Database → Add PostgreSQL. O <span class="mono">DATABASE_URL</span> é injetado
+          automaticamente e o <span class="mono">app.module.ts</span> já trata SSL em produção.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">3</div>
+      <div class="step-body">
+        <div class="step-title">Adicionar RabbitMQ (CloudAMQP)</div>
+        <div class="step-text">
+          O Railway não oferece RabbitMQ nativo. Crie uma instância no
+          <b>cloudamqp.com</b> e use a URL AMQP como <span class="mono">RABBITMQ_URL</span>.
+          <b>A fila precisa ser criada com <span class="mono">x-dead-letter-exchange</span></b> —
+          sem isso o broker responde <span class="mono">406 PRECONDITION_FAILED</span> e o
+          consumidor não sobe.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">4</div>
+      <div class="step-body">
+        <div class="step-title">Configurar as variáveis</div>
+        <div class="step-text">
+          Painel do serviço → Variables. O template completo está em
+          <span class="mono">.env.production.example</span>. Tabela obrigatória abaixo.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">5</div>
+      <div class="step-body">
+        <div class="step-title">Gerar a URL pública</div>
+        <div class="step-text">
+          Settings → Networking → Generate Domain. Guarde a URL: ela vira o
+          <span class="mono">apiBaseUrl</span> do frontend e o
+          <span class="mono">CORS_ORIGIN</span> precisa apontar de volta para a Vercel.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">6</div>
+      <div class="step-body">
+        <div class="step-title">Verificar</div>
+        <div class="step-text">
+          <span class="mono">GET /health</span> devolve status do banco com latência, do RabbitMQ,
+          versão e uptime. Em produção o Swagger fica <b>desligado</b> por decisão de segurança —
+          <span class="mono">/api/docs</span> só responde fora de produção.
+        </div>
+      </div>
+    </div>
+
+    <table>
+      <tr><th>Variável</th><th>Obrig.</th><th>Observação</th></tr>
+      <tr><td><code>NODE_ENV</code></td><td>sim</td><td><code>production</code> — também desliga o Swagger</td></tr>
+      <tr><td><code>DATABASE_URL</code></td><td>auto</td><td>Injetado pelo plugin PostgreSQL</td></tr>
+      <tr><td><code>DB_SYNC</code></td><td>sim</td><td><b>Sempre <code>false</code></b>. O default no código já é <code>false</code>; as tabelas vêm das migrations</td></tr>
+      <tr><td><code>COGNITO_USER_POOL_ID</code></td><td>sim</td><td>Pool do Cognito em <code>sa-east-1</code></td></tr>
+      <tr><td><code>COGNITO_CLIENT_ID</code></td><td>sim</td><td>App client sem secret (SPA)</td></tr>
+      <tr><td><code>AWS_REGION</code></td><td>sim</td><td><code>sa-east-1</code></td></tr>
+      <tr><td><code>STRIPE_SECRET_KEY</code></td><td>sim</td><td><code>sk_live_…</code> em produção</td></tr>
+      <tr><td><code>STRIPE_WEBHOOK_SECRET</code></td><td>sim</td><td>Gerado ao criar o endpoint no painel Stripe</td></tr>
+      <tr><td><code>STRIPE_CONNECT_WEBHOOK_SECRET</code></td><td>rec.</td><td>Se os eventos de Connect usarem chave própria</td></tr>
+      <tr><td><code>PLATFORM_FEE_PERCENT</code></td><td>sim</td><td>Comissão da plataforma. <b>Atenção:</b> hoje o gateway de pagamento tem <code>0.05</code> fixo no código — mudar só esta variável não altera a cobrança</td></tr>
+      <tr><td><code>CORS_ORIGIN</code></td><td>sim</td><td>URL da Vercel. Aceita lista separada por vírgula</td></tr>
+      <tr><td><code>RABBITMQ_URL</code></td><td>sim</td><td>CloudAMQP. A senha é redigida nos logs</td></tr>
+      <tr><td><code>RABBITMQ_QUEUE</code></td><td>sim</td><td><code>virtual_mural_queue</code></td></tr>
+      <tr><td><code>RABBITMQ_DLX_EXCHANGE</code></td><td>sim</td><td><code>virtual_mural_dlx</code></td></tr>
+      <tr><td><code>VAPID_PUBLIC_KEY</code></td><td>sim</td><td>Sem as chaves VAPID o Web Push não funciona</td></tr>
+      <tr><td><code>VAPID_PRIVATE_KEY</code></td><td>sim</td><td>Gerar com <code>npx web-push generate-vapid-keys</code></td></tr>
+      <tr><td><code>VAPID_SUBJECT</code></td><td>sim</td><td><code>mailto:…</code></td></tr>
+      <tr><td><code>SENTRY_DSN</code></td><td>rec.</td><td>Sem isso os erros de produção ficam cegos</td></tr>
+      <tr><td><code>SES_FROM_EMAIL</code></td><td>opc.</td><td>Remetente verificado no SES</td></tr>
+    </table>
+
+    <div class="note bad">
+      <b>Nunca suba um <span class="mono">.env</span> com valores reais para o Git.</b>
+      Chave publicável (<span class="mono">pk_live_</span>) no repositório é normal e esperado;
+      chave secreta (<span class="mono">sk_live_</span>) é incidente de segurança.
+      Vale ligar um verificador de segredos na esteira de CI.
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-title">▲ Parte 2 — Frontend (Angular 21) na Vercel</div>
+    <div class="layer-sub">SSR · CDN global · cerca de 5 minutos</div>
+
+    <div class="step">
+      <div class="step-n">1</div>
+      <div class="step-body">
+        <div class="step-title">Importar o projeto</div>
+        <div class="step-text">
+          Add New Project → importe <span class="mono">virtual-mural-aws-project</span>.
+          A Vercel lê o <span class="mono">vercel.json</span> da raiz e configura sozinha.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">2</div>
+      <div class="step-body">
+        <div class="step-title">Atualizar os environments antes do build</div>
+        <div class="step-text">
+          Este é o passo que mais causa confusão: o Angular <b>embute</b>
+          <span class="mono">environments.prod.ts</span> no momento do build.
+          Variável de ambiente configurada na Vercel <b>não</b> chega até esse arquivo —
+          o valor precisa estar no código, commitado, antes do deploy.
+        </div>
+        <pre>apiBaseUrl:      'https://SEU-BACKEND.up.railway.app/api/v1'
+redirectSignIn:  'https://SEU-PROJETO.vercel.app/auth/callback'
+redirectSignOut: 'https://SEU-PROJETO.vercel.app/'
+stripePublishableKey: 'pk_live_…'
+sentryDsn:       '' &lt;-- hoje vazio: o Sentry do frontend está desligado</pre>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">3</div>
+      <div class="step-body">
+        <div class="step-title">Conferir os headers do vercel.json</div>
+        <div class="step-text">
+          O arquivo carrega a CSP e os headers de segurança. Dois pontos que já morderam:
+          <b>(a)</b> a CSP precisa liberar <span class="mono">fonts.googleapis.com</span> e
+          <span class="mono">fonts.gstatic.com</span>, senão os Material Icons viram texto;
+          <b>(b)</b> <span class="mono">/assets/*</span> precisa de
+          <span class="mono">max-age=0, must-revalidate</span>, senão o PWA serve JSONs de i18n
+          antigos e as traduções viram chaves no celular.
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-n">4</div>
+      <div class="step-body">
+        <div class="step-title">Fechar o círculo</div>
+        <div class="step-text">
+          Com a URL da Vercel em mãos, volte ao Railway e ajuste
+          <span class="mono">CORS_ORIGIN</span> e as URLs de retorno do Stripe Connect.
+          No Cognito, adicione a URL de callback nas <i>Allowed callback URLs</i> do app client.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-title">🔍 Checklist pós-deploy</div>
+    <div class="layer-sub">O que verificar antes de considerar o deploy bom.</div>
+    <div class="status-items">
+      <div class="status-item"><div class="dot dot-green"></div><span><span class="mono">/health</span> responde com banco e broker saudáveis</span></div>
+      <div class="status-item"><div class="dot dot-green"></div><span>Login com Google e com e-mail/senha completam o ciclo até o mural</span></div>
+      <div class="status-item"><div class="dot dot-green"></div><span>Material Icons aparecem como ícone, não como texto (checa a CSP)</span></div>
+      <div class="status-item"><div class="dot dot-green"></div><span>Trocar o idioma traduz de verdade no celular (checa o cache de assets)</span></div>
+      <div class="status-item"><div class="dot dot-green"></div><span>Um pagamento de valor mínimo aparece no painel do Stripe com o split correto</span></div>
+      <div class="status-item"><div class="dot dot-green"></div><span>O webhook do Stripe registra entrega com status 200</span></div>
+      <div class="status-item"><div class="dot dot-green"></div><span>Push chega no celular com o app em segundo plano</span></div>
+      <div class="status-item"><div class="dot dot-yellow"></div><span>Um erro forçado aparece no Sentry — hoje só o backend reporta</span></div>
+    </div>
+  </div>
+
+  <div class="note bad">
+    <b>Antes de publicar em loja de aplicativos:</b> não existe rotina de estorno no backend.
+    Um app que cobra e não tem caminho de cancelamento com devolução acumula reclamação
+    e vira alvo de remoção. Está como item crítico no plano de desenvolvimento.
+  </div>
+  <div class="footer">
+    Mural Virtual de Condomínio &middot; documentação técnica &middot; 21 de agosto de 2026
+  </div>
+</div>
+
+</body>
+</html>

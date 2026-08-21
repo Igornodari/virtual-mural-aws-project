@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mural Virtual — Arquitetura do Sistema</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #0f1117; color: #e2e8f0; min-height: 100vh;
+    padding: 32px 20px; line-height: 1.55;
+  }
+  .container { max-width: 1080px; margin: 0 auto; }
+
+  .header { text-align: center; margin-bottom: 32px; }
+  .header-badge {
+    display: inline-block; background: #1e40af22; border: 1px solid #3b82f6;
+    color: #60a5fa; font-size: 11px; font-weight: 700; letter-spacing: 2px;
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .header h1 { font-size: 30px; font-weight: 700; margin-bottom: 8px; color: #f8fafc; }
+  .header p { color: #94a3b8; font-size: 15px; }
+  .header .stamp { color: #64748b; font-size: 12px; margin-top: 10px; }
+
+  .tabs {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    margin-bottom: 28px;
+  }
+  .tab {
+    background: #1a1d27; border: 1px solid #2a2f3e; color: #94a3b8;
+    padding: 9px 16px; border-radius: 8px; cursor: pointer; font-size: 13px;
+    font-weight: 600; transition: all .15s; user-select: none;
+  }
+  .tab:hover { border-color: #3b82f6; color: #cbd5e1; }
+  .tab.active { background: #1e40af22; border-color: #3b82f6; color: #60a5fa; }
+  .panel { display: none; }
+  .panel.active { display: block; animation: fade .2s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; } }
+
+  .layer {
+    background: #151822; border: 1px solid #252a37; border-radius: 14px;
+    padding: 20px; margin-bottom: 18px;
+  }
+  .layer-title {
+    font-size: 15px; font-weight: 700; color: #f1f5f9; margin-bottom: 4px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .layer-sub { color: #64748b; font-size: 12.5px; margin-bottom: 16px; }
+
+  .grid { display: grid; gap: 12px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+  .card {
+    background: #1a1d27; border: 1px solid #2a2f3e; border-radius: 10px;
+    padding: 14px;
+  }
+  .card-head {
+    display: flex; align-items: center; gap: 8px; margin-bottom: 4px;
+    font-weight: 700; font-size: 13.5px; color: #e2e8f0;
+  }
+  .card-sub { color: #64748b; font-size: 11.5px; margin-bottom: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    background: #0f1117; border: 1px solid #2a2f3e; border-radius: 6px;
+    padding: 4px 8px; font-size: 11.5px; color: #94a3b8;
+    font-family: 'SF Mono', Consolas, monospace;
+  }
+  .chip.new { border-color: #3b82f6; color: #93c5fd; }
+  .chip.warn { border-color: #b45309; color: #fbbf24; }
+  .chip.bad { border-color: #b91c1c; color: #fca5a5; }
+
+  .connector {
+    text-align: center; color: #475569; font-size: 12px; margin: 6px 0 14px;
+    letter-spacing: 1px;
+  }
+
+  .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; }
+  .flow-step {
+    flex: 1 1 150px; background: #1a1d27; border: 1px solid #2a2f3e;
+    border-radius: 10px; padding: 12px; text-align: center;
+  }
+  .flow-step .n {
+    display: inline-block; width: 22px; height: 22px; line-height: 22px;
+    border-radius: 50%; background: #1e40af33; color: #60a5fa;
+    font-size: 11px; font-weight: 700; margin-bottom: 6px;
+  }
+  .flow-step .t { font-size: 12.5px; font-weight: 600; color: #e2e8f0; }
+  .flow-step .d { font-size: 11px; color: #64748b; margin-top: 3px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th {
+    background: #1a1d27; color: #94a3b8; text-align: left; padding: 9px 10px;
+    font-size: 11.5px; text-transform: uppercase; letter-spacing: .6px;
+    border-bottom: 1px solid #2a2f3e;
+  }
+  td { padding: 9px 10px; border-bottom: 1px solid #1f2430; color: #cbd5e1; vertical-align: top; }
+  td code, .mono {
+    font-family: 'SF Mono', Consolas, monospace; font-size: 11.5px; color: #93c5fd;
+  }
+
+  .badge {
+    display: inline-block; padding: 3px 9px; border-radius: 999px;
+    font-size: 10.5px; font-weight: 700; letter-spacing: .5px;
+  }
+  .badge-ok { background: #05966922; color: #34d399; border: 1px solid #059669; }
+  .badge-partial { background: #b4530922; color: #fbbf24; border: 1px solid #b45309; }
+  .badge-bad { background: #b91c1c22; color: #fca5a5; border: 1px solid #b91c1c; }
+  .badge-none { background: #47556922; color: #94a3b8; border: 1px solid #475569; }
+
+  .status-card {
+    background: #1a1d27; border: 1px solid #2a2f3e; border-radius: 10px; padding: 14px;
+  }
+  .status-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px; gap: 8px;
+  }
+  .status-title { font-weight: 700; font-size: 13.5px; color: #e2e8f0; }
+  .status-items { display: flex; flex-direction: column; gap: 7px; }
+  .status-item {
+    display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: #94a3b8;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+  .dot-green { background: #10b981; }
+  .dot-yellow { background: #f59e0b; }
+  .dot-red { background: #ef4444; }
+  .dot-gray { background: #475569; }
+
+  .note {
+    background: #1e40af14; border-left: 3px solid #3b82f6; border-radius: 0 8px 8px 0;
+    padding: 12px 14px; margin: 14px 0; font-size: 12.5px; color: #cbd5e1;
+  }
+  .note.warn { background: #b4530914; border-left-color: #f59e0b; }
+  .note.bad { background: #b91c1c14; border-left-color: #ef4444; }
+  .note b { color: #f1f5f9; }
+
+  .step { display: flex; gap: 14px; margin-bottom: 18px; }
+  .step-n {
+    flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+    background: #1e40af33; border: 1px solid #3b82f6; color: #60a5fa;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700;
+  }
+  .step-body { flex: 1; }
+  .step-title { font-weight: 700; font-size: 14px; color: #f1f5f9; margin-bottom: 5px; }
+  .step-text { font-size: 12.5px; color: #94a3b8; }
+  pre {
+    background: #0b0d13; border: 1px solid #252a37; border-radius: 8px;
+    padding: 12px; overflow-x: auto; margin: 10px 0;
+    font-family: 'SF Mono', Consolas, monospace; font-size: 11.5px;
+    color: #cbd5e1; line-height: 1.5;
+  }
+  .footer {
+    margin-top: 36px; padding-top: 18px; border-top: 1px solid #252a37;
+    text-align: center; color: #475569; font-size: 11.5px;
+  }
+  a { color: #60a5fa; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="header-badge">ARQUITETURA · FULL STACK · 2026</div>
+    <h1>🏘️ Mural Virtual — Arquitetura do Sistema</h1>
+    <p>Frontend Angular 21 e backend NestJS 11, módulo a módulo, com o status real de cada área</p>
+    <div class="stamp">Atualizado em 21 de agosto de 2026 &middot; gerado a partir da leitura do código na branch master</div>
+  </div>
+  <div class="tabs">
+    <div class="tab active" onclick="showPanel('overview', this)">🗂 Visão Geral</div>
+    <div class="tab" onclick="showPanel('flow', this)">🔄 Fluxo de Dados</div>
+    <div class="tab" onclick="showPanel('backend', this)">⚙️ Backend / Módulos</div>
+    <div class="tab" onclick="showPanel('frontend', this)">🎨 Frontend / Telas</div>
+    <div class="tab" onclick="showPanel('infra', this)">☁️ Infraestrutura</div>
+    <div class="tab" onclick="showPanel('status', this)">✅ Status do Projeto</div>
+  </div>
+
+  <div id="panel-overview" class="panel active">
+  <div class="layer">
+    <div class="layer-title">🎨 Frontend — Angular 21 (SSR na Vercel)</div>
+    <div class="layer-sub">Standalone components, lazy loading por rota, Angular Material e i18n pt/en.</div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="card-head">🌐 Páginas (features)</div>
+        <div class="card-sub">52 componentes standalone</div>
+        <div class="chips"><span class="chip">auth/*</span><span class="chip">onboarding</span><span class="chip">mural/customer</span><span class="chip">mural/provider</span><span class="chip">mural/appointments</span><span class="chip">profile</span><span class="chip">legal</span><span class="chip">payment</span><span class="chip">not-found</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🧩 Componentes compartilhados</div>
+        <div class="card-sub">shared/components</div>
+        <div class="chips"><span class="chip">PaymentMethodDialog</span><span class="chip">PixQrDialog</span><span class="chip">BaseComponent</span><span class="chip">FullCalendar</span><span class="chip">ECharts</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🔁 Serviços & estado</div>
+        <div class="card-sub">Injectable + RxJS</div>
+        <div class="chips"><span class="chip">AuthService</span><span class="chip">OnboardingService</span><span class="chip">UserApiService</span><span class="chip">CondominiumApiService</span><span class="chip">LocalStorageService</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🛡️ Core — guards & interceptors</div>
+        <div class="card-sub">3 guards, 5 interceptors</div>
+        <div class="chips"><span class="chip">authGuard</span><span class="chip">onboardingGuard</span><span class="chip">providerGuard</span><span class="chip">auth</span><span class="chip">errors</span><span class="chip">loading</span><span class="chip">request</span><span class="chip">response</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">☁️ Autenticação externa</div>
+        <div class="card-sub">AWS Amplify + Cognito</div>
+        <div class="chips"><span class="chip">Cognito Hosted UI</span><span class="chip">Google OAuth</span><span class="chip">JWT RS256</span><span class="chip">/auth/callback</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">📱 PWA</div>
+        <div class="card-sub">instalação e push</div>
+        <div class="chips"><span class="chip">manifest.webmanifest</span><span class="chip">sw-push.js</span><span class="chip warn">sem SW de cache</span></div>
+      </div>
+    </div>
+  </div><div class="connector">↕ &nbsp; HTTPS REST &nbsp;·&nbsp; Bearer JWT (Cognito) &nbsp;·&nbsp; Webhook Stripe &nbsp; ↕</div>  <div class="layer">
+    <div class="layer-title">⚙️ Backend — NestJS 11 (Docker no Railway)</div>
+    <div class="layer-sub">REST /api/v1, TypeORM sobre PostgreSQL, eventos por RabbitMQ.</div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="card-head">🚦 Controllers</div>
+        <div class="card-sub">REST API v1</div>
+        <div class="chips"><span class="chip">/auth</span><span class="chip">/users</span><span class="chip">/condominiums</span><span class="chip">/services</span><span class="chip">/appointments</span><span class="chip">/reviews</span><span class="chip">/notifications</span><span class="chip">/stripe-connect</span><span class="chip">/stripe/webhook</span><span class="chip">/health</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">⚙️ Serviços de domínio</div>
+        <div class="card-sub">regra de negócio</div>
+        <div class="chips"><span class="chip">UsersService</span><span class="chip">ServicesService</span><span class="chip">AppointmentCreationService</span><span class="chip">AppointmentStatusService</span><span class="chip">AppointmentPaymentService</span><span class="chip">ReviewsService</span><span class="chip">StripeConnectService</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🗄️ Entidades</div>
+        <div class="card-sub">TypeORM · PostgreSQL 16</div>
+        <div class="chips"><span class="chip">User</span><span class="chip">Condominium</span><span class="chip">Service</span><span class="chip">Appointment</span><span class="chip">Payment</span><span class="chip">Review</span><span class="chip new">Notification</span><span class="chip new">PushSubscription</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">📨 Mensageria</div>
+        <div class="card-sub">RabbitMQ + DLX/DLQ</div>
+        <div class="chips"><span class="chip">service.created</span><span class="chip">appointment.requested</span><span class="chip">review.submitted</span><span class="chip new">DeadLetterQueueConsumer</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🔔 Notificações</div>
+        <div class="card-sub">4 canais</div>
+        <div class="chips"><span class="chip">in-app</span><span class="chip">Web Push (VAPID)</span><span class="chip">SSE</span><span class="chip">WhatsApp</span><span class="chip">E-mail (SES)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">💳 Pagamentos</div>
+        <div class="card-sub">Stripe SDK</div>
+        <div class="chips"><span class="chip">Checkout Session</span><span class="chip">PIX (QR)</span><span class="chip">Connect Express</span><span class="chip">split 5%</span><span class="chip">webhooks assinados</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <div id="panel-flow" class="panel">
+  <div class="layer">
+    <div class="layer-title">🔄 Jornada de um agendamento</div>
+    <div class="layer-sub">Do login até o dinheiro liquidado na conta do prestador.</div>
+    <div class="flow">
+      <div class="flow-step"><div class="n">1</div><div class="t">Login</div><div class="d">Cognito Hosted UI ou Google OAuth</div></div>
+      <div class="flow-step"><div class="n">2</div><div class="t">JWT RS256</div><div class="d">Amplify guarda; interceptor injeta Bearer</div></div>
+      <div class="flow-step"><div class="n">3</div><div class="t">Onboarding</div><div class="d">Vincula a um condomínio</div></div>
+      <div class="flow-step"><div class="n">4</div><div class="t">Mural</div><div class="d">Lista serviços do condomínio</div></div>
+      <div class="flow-step"><div class="n">5</div><div class="t">Agendar</div><div class="d">Transação + trava pessimista no slot</div></div>
+      <div class="flow-step"><div class="n">6</div><div class="t">Pagar</div><div class="d">Checkout ou PIX, split 5%</div></div>
+      <div class="flow-step"><div class="n">7</div><div class="t">Webhook</div><div class="d">Assinatura validada, status atualizado</div></div>
+      <div class="flow-step"><div class="n">8</div><div class="t">Notificar</div><div class="d">Evento no RabbitMQ → push/e-mail</div></div>
+    </div>
+    <div class="note">
+      <b>O passo 5 é a parte mais bem resolvida do sistema.</b> A criação do agendamento roda
+      dentro de uma transação, carrega os agendamentos do dia com <span class="mono">setLock('pessimistic_write')</span>
+      e rejeita sobreposição considerando duração e pausa configuradas no serviço.
+    </div>
+    <div class="note bad">
+      <b>O passo 4 não filtra por vínculo real.</b> <span class="mono">GET /services?condominiumId=</span>
+      aceita qualquer identificador, e o usuário entra em qualquer condomínio apenas
+      declarando o ID no onboarding. Ver a aba <b>Status do Projeto</b>.
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-title">💰 Fluxo do dinheiro (Stripe Connect)</div>
+    <div class="layer-sub">Cobrança com destino — a plataforma é a comerciante do registro.</div>
+    <table>
+      <tr><th>Etapa</th><th>O que acontece</th><th>Onde</th></tr>
+      <tr><td>Criação</td><td>Checkout Session (cartão) ou PaymentIntent (PIX) com <code>application_fee_amount</code> e <code>transfer_data.destination</code></td><td><code>stripe-payment-gateway.service.ts</code></td></tr>
+      <tr><td>Confirmação</td><td>Webhook valida assinatura com a chave da plataforma e, se falhar, a do Connect</td><td><code>stripe-webhooks.controller.ts</code></td></tr>
+      <tr><td>Split</td><td>95% ao prestador, 5% retidos como taxa da plataforma</td><td><code>PLATFORM_FEE_RATE</code></td></tr>
+      <tr><td>Liquidação</td><td>Stripe transfere para a conta Express do prestador</td><td>Painel Stripe Connect</td></tr>
+    </table>
+    <div class="note warn">
+      <b>A taxa de processamento sai da plataforma, não do prestador.</b> Em cobrança com destino
+      quem paga a taxa do meio de pagamento é a plataforma — então dos 5% cobrados sobra
+      uma fração pequena. Detalhado no relatório de monetização.
+    </div>
+  </div>
+  </div>
+  <div id="panel-backend" class="panel">
+  <div class="layer">
+    <div class="layer-title">⚙️ Módulos do backend</div>
+    <div class="layer-sub">Um card por módulo em src/, com os arquivos que carregam a regra.</div>
+    <div class="grid g3">
+      <div class="card">
+        <div class="card-head">🔐 auth</div>
+        <div class="card-sub">JWT Cognito</div>
+        <div class="chips"><span class="chip">CognitoJwtStrategy</span><span class="chip">JwtAuthGuard</span><span class="chip">GET /auth/me</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">👤 users</div>
+        <div class="card-sub">perfil, onboarding e LGPD</div>
+        <div class="chips"><span class="chip">updateOnboarding</span><span class="chip">acceptTerms</span><span class="chip">exportData</span><span class="chip">deleteAccount</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🏢 condominiums</div>
+        <div class="card-sub">CRUD e busca por CEP</div>
+        <div class="chips"><span class="chip bad">sem papel de admin</span><span class="chip">findByZipCode</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🧰 services</div>
+        <div class="card-sub">serviços do prestador</div>
+        <div class="chips"><span class="chip">availabilitySlots</span><span class="chip">trackMetric</span><span class="chip">getProviderAnalytics</span><span class="chip">recalcRating</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">📅 appointments</div>
+        <div class="card-sub">7 serviços especializados</div>
+        <div class="chips"><span class="chip">Creation</span><span class="chip">Availability</span><span class="chip">Status</span><span class="chip">Payment</span><span class="chip">Query</span><span class="chip">Notification</span><span class="chip">ReminderScheduler</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">⭐ reviews</div>
+        <div class="card-sub">avaliações anônimas</div>
+        <div class="chips"><span class="chip bad">sem exigir agendamento</span><span class="chip">recalcRating</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🔔 notifications</div>
+        <div class="card-sub">in-app, push, WhatsApp</div>
+        <div class="chips"><span class="chip">WebPushService</span><span class="chip">InAppNotificationsService</span><span class="chip">WhatsappService</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">📨 messaging</div>
+        <div class="card-sub">RabbitMQ</div>
+        <div class="chips"><span class="chip">MuralEventsConsumer</span><span class="chip">DeadLetterQueueConsumer</span><span class="chip">backoff exponencial</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">💳 stripe-connect</div>
+        <div class="card-sub">conta Express do prestador</div>
+        <div class="chips"><span class="chip">createAccountLink</span><span class="chip">handleAccountUpdated</span><span class="chip">PLATFORM_FEE_PERCENT</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">❤️ health</div>
+        <div class="card-sub">readiness enriquecido</div>
+        <div class="chips"><span class="chip">latência do DB</span><span class="chip">RabbitMQ</span><span class="chip">versão</span><span class="chip">uptime</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🐛 sentry</div>
+        <div class="card-sub">captura de erro</div>
+        <div class="chips"><span class="chip">SentryReporter</span><span class="chip">AllExceptionsFilter</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🗃️ database</div>
+        <div class="card-sub">17 migrations</div>
+        <div class="chips"><span class="chip">DB_SYNC=false</span><span class="chip">migrationsRun</span></div>
+      </div>
+    </div>
+  </div>  <div class="note">
+    <b>Onde a regra de autorização mora.</b> Serviço e agendamento checam propriedade
+    (<span class="mono">providerId</span>, <span class="mono">customerId</span>) antes de alterar.
+    O que falta é a checagem de <b>vínculo com o condomínio</b> — hoje nenhuma rota confere se o
+    recurso pertence ao condomínio do solicitante.
+  </div>
+  </div>
+  <div id="panel-frontend" class="panel">
+  <div class="layer">
+    <div class="layer-title">🎨 Telas e organização do frontend</div>
+    <div class="layer-sub">src/app — features por domínio, core para infraestrutura, shared para reuso.</div>
+    <div class="grid g3">
+      <div class="card">
+        <div class="card-head">🔑 features/auth</div>
+        <div class="card-sub">5 telas</div>
+        <div class="chips"><span class="chip">login</span><span class="chip">register</span><span class="chip">forgot-password</span><span class="chip">confirm-email</span><span class="chip">callback</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🏘️ features/onboarding</div>
+        <div class="card-sub">vínculo com condomínio</div>
+        <div class="chips"><span class="chip">condominium-onboarding</span><span class="chip">ViaCEP</span><span class="chip bad">sem verificação</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🛒 features/mural/customer</div>
+        <div class="card-sub">mural do morador</div>
+        <div class="chips"><span class="chip">customer-dashboard</span><span class="chip">customer-filters</span><span class="chip">customer-hero</span><span class="chip">customer-service-details</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🧑‍🔧 features/mural/provider</div>
+        <div class="card-sub">área do prestador</div>
+        <div class="chips"><span class="chip">provider-dashboard</span><span class="chip">service-analytics</span><span class="chip">Stripe Connect</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">📆 features/mural/appointments</div>
+        <div class="card-sub">agenda</div>
+        <div class="chips"><span class="chip">appointments-page</span><span class="chip">FullCalendar</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">⚖️ features/legal</div>
+        <div class="card-sub">LGPD</div>
+        <div class="chips"><span class="chip">/termos</span><span class="chip">/privacidade</span><span class="chip">rotas públicas</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">💳 features/payment</div>
+        <div class="card-sub">retorno do Stripe</div>
+        <div class="chips"><span class="chip">payment-success</span><span class="chip">payment-cancel</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🛡️ core/guards</div>
+        <div class="card-sub">3 guards</div>
+        <div class="chips"><span class="chip">authGuard</span><span class="chip">onboardingGuard</span><span class="chip">providerGuard</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🔌 core/interceptors</div>
+        <div class="card-sub">cadeia HTTP</div>
+        <div class="chips"><span class="chip">auth</span><span class="chip">errors</span><span class="chip">loading</span><span class="chip">request</span><span class="chip">response</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🌍 i18n</div>
+        <div class="card-sub">ngx-translate</div>
+        <div class="chips"><span class="chip">pt</span><span class="chip">en</span><span class="chip">cache-busting ?v=</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🎨 tema</div>
+        <div class="card-sub">Angular Material</div>
+        <div class="chips"><span class="chip">styles.scss</span><span class="chip">dark mode parcial</span><span class="chip warn">breakpoints sem padrão</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🧪 testes</div>
+        <div class="card-sub">Vitest + Playwright</div>
+        <div class="chips"><span class="chip">43 specs</span><span class="chip">e2e: auth, onboarding, booking, navigation</span></div>
+      </div>
+    </div>
+  </div>  <div class="note warn">
+    <b>Não existe mais RoleGuard.</b> A documentação anterior citava um guard de papel
+    <span class="mono">provider/customer</span>. Esse modelo foi substituído: todo usuário vinculado
+    é morador, e ser prestador virou uma flag opt-in (<span class="mono">isProvider</span>) protegida
+    pelo <span class="mono">providerGuard</span>. As colunas antigas de papel foram removidas por migration.
+  </div>
+  </div>
+  <div id="panel-infra" class="panel">
+  <div class="layer">
+    <div class="layer-title">☁️ Infraestrutura</div>
+    <div class="layer-sub">Onde cada peça roda e o que precisa estar configurado.</div>
+    <div class="grid g3">
+      <div class="card">
+        <div class="card-head">▲ Vercel</div>
+        <div class="card-sub">frontend com SSR</div>
+        <div class="chips"><span class="chip">vercel.json</span><span class="chip">headers de segurança</span><span class="chip">CDN</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🚂 Railway</div>
+        <div class="card-sub">backend em Docker</div>
+        <div class="chips"><span class="chip">Dockerfile multi-stage</span><span class="chip">healthcheck /health</span><span class="chip">migrationsRun</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🐘 PostgreSQL</div>
+        <div class="card-sub">Railway</div>
+        <div class="chips"><span class="chip">DATABASE_URL</span><span class="chip">SSL em produção</span><span class="chip">17 migrations</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🐇 CloudAMQP</div>
+        <div class="card-sub">RabbitMQ gerenciado</div>
+        <div class="chips"><span class="chip">DLX configurado</span><span class="chip">backoff exponencial</span><span class="chip">senha redigida no log</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🔐 AWS Cognito</div>
+        <div class="card-sub">sa-east-1</div>
+        <div class="chips"><span class="chip">User Pool</span><span class="chip">Google OAuth</span><span class="chip">JWT RS256</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">💳 Stripe</div>
+        <div class="card-sub">modo live</div>
+        <div class="chips"><span class="chip">Connect Express</span><span class="chip">PIX</span><span class="chip">webhooks</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">📧 AWS SES / SNS</div>
+        <div class="card-sub">e-mail e push</div>
+        <div class="chips"><span class="chip">SES_FROM_EMAIL</span><span class="chip">VAPID configurado</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">🐛 Sentry</div>
+        <div class="card-sub">observabilidade</div>
+        <div class="chips"><span class="chip">backend ativo</span><span class="chip bad">frontend com DSN vazio</span></div>
+      </div>
+      <div class="card">
+        <div class="card-head">⚙️ GitHub Actions</div>
+        <div class="card-sub">CI/CD</div>
+        <div class="chips"><span class="chip">lint</span><span class="chip">test</span><span class="chip">build</span><span class="chip">validação de branch</span></div>
+      </div>
+    </div>
+  </div>  <div class="note bad">
+    <b>O Sentry do frontend não está ligado em produção.</b> <span class="mono">environments.prod.ts</span>
+    tem <span class="mono">sentryDsn: ''</span> com um comentário pedindo para configurar por variável
+    na Vercel — mas o Angular embute esse arquivo no momento do build e nada lê variável de
+    ambiente ali. Erro de usuário em produção hoje não chega a lugar nenhum.
+  </div>
+  </div>
+  <div id="panel-status" class="panel">
+  <div class="layer">
+    <div class="layer-title">✅ Status real do projeto</div>
+    <div class="layer-sub">Situação de cada área conforme a auditoria de agosto de 2026.</div>
+    <div class="grid g2">
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">🔐 Autenticação</div>
+          <span class="badge badge-ok">OK</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>Cognito com JWT RS256 validado por JWKS</div><div class="status-item"><div class="dot dot-green"></div>Google OAuth e e-mail/senha</div><div class="status-item"><div class="dot dot-green"></div>Guards de rota no frontend</div><div class="status-item"><div class="dot dot-green"></div>Recuperação de senha e confirmação de e-mail</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">📅 Agendamento</div>
+          <span class="badge badge-ok">OK</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>Transação com trava pessimista no slot</div><div class="status-item"><div class="dot dot-green"></div>Sobreposição considera duração e pausa</div><div class="status-item"><div class="dot dot-green"></div>Máquina de status com autorização por papel</div><div class="status-item"><div class="dot dot-green"></div>Scheduler de lembretes</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">🏢 Multi-tenancy</div>
+          <span class="badge badge-bad">CRÍTICO</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-red"></div>Vínculo com condomínio é autodeclarado</div><div class="status-item"><div class="dot dot-red"></div>GET /services aceita qualquer condominiumId</div><div class="status-item"><div class="dot dot-red"></div>CRUD de condomínio sem papel de admin</div><div class="status-item"><div class="dot dot-red"></div>Agendamento não confere o condomínio do serviço</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">⭐ Avaliações</div>
+          <span class="badge badge-bad">CRÍTICO</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-red"></div>Não exige agendamento concluído</div><div class="status-item"><div class="dot dot-green"></div>Trava de avaliação duplicada</div><div class="status-item"><div class="dot dot-green"></div>Listagem anônima</div><div class="status-item"><div class="dot dot-yellow"></div>Sem canal de denúncia/moderação</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">💳 Pagamento</div>
+          <span class="badge badge-partial">PARCIAL</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>Webhook com assinatura validada</div><div class="status-item"><div class="dot dot-green"></div>Split 5% via Connect, testado em produção</div><div class="status-item"><div class="dot dot-red"></div>Nenhuma rotina de estorno</div><div class="status-item"><div class="dot dot-red"></div>Saldo preso se o prestador não tem conta Connect</div><div class="status-item"><div class="dot dot-yellow"></div>Taxa de 5% definida em dois lugares</div><div class="status-item"><div class="dot dot-yellow"></div>Webhook sem idempotência por event.id</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">🪪 Verificação de morador</div>
+          <span class="badge badge-none">NÃO EXISTE</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-gray"></div>Especificação escrita em .spec/features/</div><div class="status-item"><div class="dot dot-gray"></div>Sem envio de comprovante</div><div class="status-item"><div class="dot dot-gray"></div>Sem número de unidade no cadastro</div><div class="status-item"><div class="dot dot-gray"></div>Base de condomínios sem curadoria</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">📊 Observabilidade</div>
+          <span class="badge badge-partial">PARCIAL</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>Sentry ativo no backend</div><div class="status-item"><div class="dot dot-green"></div>Health check com DB, broker, versão e uptime</div><div class="status-item"><div class="dot dot-red"></div>Sentry do frontend com DSN vazio</div><div class="status-item"><div class="dot dot-yellow"></div>Sem alerta configurado</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">⚖️ LGPD</div>
+          <span class="badge badge-ok">OK</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>Aceite de termos com timestamp</div><div class="status-item"><div class="dot dot-green"></div>Exportação de dados (Art. 18, I)</div><div class="status-item"><div class="dot dot-green"></div>Anonimização (Art. 18, IV)</div><div class="status-item"><div class="dot dot-yellow"></div>Prazo de retenção não documentado</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">🧪 Testes e CI</div>
+          <span class="badge badge-partial">PARCIAL</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>25 specs no backend, 43 no frontend</div><div class="status-item"><div class="dot dot-green"></div>Playwright com 4 fluxos e2e</div><div class="status-item"><div class="dot dot-yellow"></div>Sem piso de cobertura</div><div class="status-item"><div class="dot dot-red"></div>CI roda com --passWithNoTests</div></div>
+      </div>
+      <div class="status-card">
+        <div class="status-header">
+          <div class="status-title">📱 PWA e Play Store</div>
+          <span class="badge badge-partial">PARCIAL</span>
+        </div>
+        <div class="status-items"><div class="status-item"><div class="dot dot-green"></div>manifest e ícones completos</div><div class="status-item"><div class="dot dot-green"></div>Meta tags iOS e loading inline</div><div class="status-item"><div class="dot dot-red"></div>Sem service worker de cache</div><div class="status-item"><div class="dot dot-red"></div>Sem estorno — bloqueia publicação</div></div>
+      </div>
+    </div>
+    <div class="note">
+      <b>Como ler este quadro.</b> Verde é o que está pronto e verificado no código.
+      Amarelo é o que existe mas tem ressalva. Vermelho é lacuna aberta.
+      A lista completa, com arquivo e linha, está em
+      <span class="mono">.spec/BACKLOG.md</span> no repositório do backend.
+    </div>
+  </div>
+  </div>
+  <div class="footer">
+    Mural Virtual de Condomínio &middot; documentação técnica &middot; 21 de agosto de 2026
+  </div>
+</div>
+<script>
+  function showPanel(id, el) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('panel-' + id).classList.add('active');
+    el.classList.add('active');
+  }
+</script>
+</body>
+</html>
