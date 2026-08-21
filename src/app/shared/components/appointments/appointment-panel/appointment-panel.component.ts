@@ -7,6 +7,8 @@ import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 import { MatTooltipModule } from '@angular/material/tooltip';
 import { TranslateModule } from '@ngx-translate/core';
 
+import { canCustomerCancelAppointment } from 'src/app/shared/utils/appointment-status.util';
+
 import {
   AppointmentDto,
   AppointmentStatus,
@@ -78,7 +80,7 @@ export class AppointmentPanelComponent {
   }
 
   canCancelAsCustomer(appointment: AppointmentDto): boolean {
-    return ['pending', 'confirmed', 'awaiting_payment'].includes(appointment.status);
+    return canCustomerCancelAppointment(appointment);
   }
 
   canConfirm(appointment: AppointmentDto): boolean {

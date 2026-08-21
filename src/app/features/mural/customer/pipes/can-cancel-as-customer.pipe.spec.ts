@@ -24,11 +24,37 @@ describe('CanCancelAsCustomerPipe', () => {
     },
   );
 
-  it.each(['paid', 'completed', 'cancelled'] as const)(
+  it.each(['completed', 'cancelled'] as const)(
     'deve retornar false para status "%s"',
     (status) => {
       const appt = { status } as AppointmentDto;
       expect(pipe.transform(appt)).toBe(false);
     },
   );
+
+  // ── Cancelamento de agendamento pago ────────────────────────────────────
+  // feature cancelar-agendamento-pago
+  //
+  // Antes `paid` retornava false, o que deixava o estorno do backend
+  // inalcançável pela interface. Agora depende do horário.
+
+  it('permite cancelar agendamento pago antes do horário @spec:AC-034', () => {
+    const appt = {
+      status: 'paid',
+      scheduledDate: '2099-01-15',
+      scheduledTime: '09:00',
+    } as AppointmentDto;
+
+    expect(pipe.transform(appt)).toBe(true);
+  });
+
+  it('não permite cancelar agendamento pago depois do horário @spec:AC-035', () => {
+    const appt = {
+      status: 'paid',
+      scheduledDate: '2020-01-15',
+      scheduledTime: '09:00',
+    } as AppointmentDto;
+
+    expect(pipe.transform(appt)).toBe(false);
+  });
 });
