@@ -1,0 +1,32 @@
+{
+  "feature": "observabilidade-do-frontend",
+  "timestamp": "2026-08-21T16:39:25.966Z",
+  "gitRev": "1fdd63b",
+  "command": "npm run test:ci -- --reporters=json --output-file=.spec/verification/raw.json",
+  "reporter": "vitest-json",
+  "exitCode": 0,
+  "testsParsed": 403,
+  "results": {
+    "AC-021": {
+      "status": "pass",
+      "testName": "injeção de configuração no build coloca o DSN da variável de ambiente no arquivo de produção @spec:AC-021 coloca o DSN da variável de ambiente no arquivo de produção @spec:AC-021",
+      "method": "vitest-json"
+    },
+    "AC-022": {
+      "status": "pass",
+      "testName": "injeção de configuração no build não altera nada quando a variável não está definida @spec:AC-022 não altera nada quando a variável não está definida @spec:AC-022",
+      "method": "vitest-json"
+    },
+    "AC-023": {
+      "status": "pass",
+      "testName": "SentryReporter registra erro quando falta DSN em produção @spec:AC-023 registra erro quando falta DSN em produção @spec:AC-023",
+      "method": "vitest-json"
+    },
+    "AC-024": {
+      "status": "pass",
+      "testName": "SentryReporter mantém aviso discreto fora de produção @spec:AC-024 mantém aviso discreto fora de produção @spec:AC-024",
+      "method": "vitest-json"
+    }
+  },
+  "principles": {}
+}

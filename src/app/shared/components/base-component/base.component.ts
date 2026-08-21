@@ -93,7 +93,6 @@ export default abstract class BaseComponent {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe((condominium) => {
         this.condominium = condominium;
-        console.log('Condominium updated in BaseComponent:', this.condominium);
       });
   }
 

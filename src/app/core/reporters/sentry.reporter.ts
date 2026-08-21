@@ -18,7 +18,19 @@ export const SentryReporter = {
    */
   initialize(dsn: string | undefined, environment = 'development'): void {
     if (!dsn) {
-      console.warn('[Sentry] SENTRY_DSN não configurado — monitoramento desabilitado.');
+      // Em produção, ficar sem monitoramento é defeito, não detalhe: sobe para
+      // erro para aparecer no console e no que quer que colete log do
+      // navegador. Fora de produção é o esperado e segue discreto.
+      if (environment === 'production') {
+        console.error(
+          '[Sentry] DSN não configurado em PRODUÇÃO — nenhum erro de usuário ' +
+            'será reportado. Defina SENTRY_DSN no ambiente de build.',
+        );
+      } else {
+        console.warn(
+          '[Sentry] DSN não configurado — monitoramento desabilitado.',
+        );
+      }
       return;
     }
 
